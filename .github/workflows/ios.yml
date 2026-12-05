@@ -29,18 +29,24 @@ jobs:
         run: flutter build ios --simulator --config-only
 
       - name: Build unsigned iOS app
-        run: >-
-          xcodebuild
-          -workspace ios/Runner.xcworkspace
-          -scheme Runner
-          -configuration Release
-          -sdk iphoneos
-          -destination 'generic/platform=iOS'
-          -derivedDataPath build/ios/derived
-          CODE_SIGNING_ALLOWED=NO
-          CODE_SIGNING_REQUIRED=NO
-          CODE_SIGN_IDENTITY=''
-          build
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p build/ios
+          if ! xcodebuild -quiet \
+            -workspace ios/Runner.xcworkspace \
+            -scheme Runner \
+            -configuration Release \
+            -sdk iphoneos \
+            -destination 'generic/platform=iOS' \
+            -derivedDataPath build/ios/derived \
+            CODE_SIGNING_ALLOWED=NO \
+            CODE_SIGNING_REQUIRED=NO \
+            CODE_SIGN_IDENTITY='' \
+            build > build/ios/xcodebuild.log 2>&1; then
+            tail -n 120 build/ios/xcodebuild.log
+            exit 1
+          fi
 
       - name: Package unsigned IPA
         shell: bash
