@@ -24,6 +24,10 @@
 	<string>????</string>
 	<key>CFBundleVersion</key>
 	<string>$(FLUTTER_BUILD_NUMBER)</string>
+	<key>NSCameraUsageDescription</key>
+	<string>StudyFlow использует камеру, чтобы прикрепить фото задания к чату.</string>
+	<key>NSPhotoLibraryUsageDescription</key>
+	<string>StudyFlow открывает выбранное фото задания и сохраняет его только на устройстве.</string>
 	<key>LSRequiresIPhoneOS</key>
 	<true/>
 	<key>UIApplicationSceneManifest</key>
