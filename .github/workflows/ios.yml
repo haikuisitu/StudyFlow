@@ -26,7 +26,7 @@ jobs:
         run: flutter pub get
 
       - name: Generate iOS build configuration
-        run: flutter build ios --config-only
+        run: flutter build ios --simulator --config-only
 
       - name: Build unsigned iOS app
         run: >-
