@@ -1,5 +1,2265 @@
-YªçŠx-®éÜj×¢ëiºÚ+Š§j[h‘éÜ¢éíÛ½|í:-jZ.¶›­–)Ş³V–×÷'BvF'C¦7–æ2s°¦–×÷'BvF'C¦–òs°¦–×÷'BvF'C§V’s° ¦–×÷'Bw6¶vS¦fÇWGFW"öÖFW&–ÂæF'Bs°¦–×÷'Bw6¶vS¦fÇWGFW"÷6W'f–6W2æF'Bs°¦–×÷'Bw6¶vS¦–ÖvU÷–6¶W"ö–ÖvU÷–6¶W"æF'Bs°¦–×÷'Bw6¶vS¦ÆÆÖF'BöÆÆÖF'BæF'Bs°¦–×÷'Bw6¶vS¦Ö&¶F÷våöÆFW‚öÖ&¶F÷våöÆFW‚æF'Bs°¦–×÷'Bw6¶vS§F…÷&÷f–FW"÷F…÷&÷f–FW"æF'Bs° ¦–×÷'Bv6†E÷7F÷&vRæF'Bs°¦–×÷'Bw†÷Fõ÷FW‡E÷&V6övæ—F–öâæF'Bs° §fö–BÖ–â‚’°¢'Vä†6öç7B7GVG”fÆ÷t‚’“°§Ğ ¢òòò7GVG”fÆ÷r&÷F÷G—Rv—F‚â÷F–öæÂf—'7B×'VâF÷væÆöBöbÆö6ÂtuTbÖöFVÂà¦6Æ727GVG”fÆ÷tW‡FVæG27FFVÆW75v–FvWB°¢6öç7B7GVG”fÆ÷t‡·7WW"æ¶W—Ò“° ¢÷fW'&–FP¢v–FvWB'V–ÆB„'V–ÆD6öçFW‡B6öçFW‡B’°¢&WGW&âÖFW&–Ä€¢F—FÆS¢u7GVG”fÆ÷rrÀ¢FV'Vu6†÷t6†V6¶VDÖöFT&ææW#¢fÇ6RÀ¢F†VÖS¢F†VÖTFF€¢'&–v‡FæW73¢'&–v‡FæW72æF&²À¢W6TÖFW&–Ã3¢G'VRÀ¢66fföÆD&6¶w&÷VæD6öÆ÷#¢6öÆ÷'2æ&6¶w&÷VæBÀ¢6öÆ÷%66†VÖS¢6öç7B6öÆ÷%66†VÖRæF&²€¢&–Ö'“¢6öÆ÷'2æ7F–öâÀ¢6V6öæF'“¢6öÆ÷'2æ7F–öâÀ¢7W&f6S¢6öÆ÷'2çæVÂÀ¢’À¢7Æ6„6öÆ÷#¢6öÆ÷'2çv†—FSÀ¢†–v†Æ–v‡D6öÆ÷#¢6öÆ÷'2çv†—FSÀ¢’À¢†öÖS¢6öç7B†öÖU67&VVâ‚’À¢“°¢Ğ§Ğ ¦6Æ726öÆ÷'2°¢òòF†Rf—7VÂF—&V7F–öâ—2w&†—FRöÖöæö6‡&öÖRÂÖF6†–ærF†R&VfW&Væ6Rà¢7FF–26öç7B&6¶w&÷VæBÒ6öÆ÷"ƒ„dc###“°¢7FF–26öç7BæVÂÒ6öÆ÷"ƒ„dc$#$#$"“°¢7FF–26öç7BæVÄF&²Ò6öÆ÷"ƒ„dcssr“°¢7FF–26öç7BæVÄÆ–v‡BÒ6öÆ÷"ƒ„dc3S3S3R“°¢7FF–26öç7B&÷&FW"Ò6öÆ÷"ƒ„dcC“C“C’“°¢7FF–26öç7BFW‡BÒ6öÆ÷"ƒ„ddc$c$c"“°¢7FF–26öç7B×WFVBÒ6öÆ÷"ƒ„dc”””“°¢7FF–26öç7B7F–öâÒ6öÆ÷"ƒ„dc3St#r“°¢7FF–26öç7BF†–æ¶–ærÒ6öÆ÷"ƒ„dc#S#Sdb“°§Ğ ¦f–æÂ÷7GVG”Ö&¶F÷våF†VÖRÒÖ&¶F÷väÆFW…F†VÖR€¢'&–v‡FæW73¢'&–v‡FæW72æF&²À¢&6¶w&÷VæC¢6öÆ÷'2çG&ç7&VçBÀ¢7W&f6S¢6öÆ÷'2çæVÂÀ¢öå7W&f6S¢6öÆ÷'2çFW‡BÀ¢&–Ö'“¢6öÆ÷'2æ7F–öâÀ¢6öFT&6¶w&÷VæC¢6öÆ÷'2çæVÄF&²À¢6öFTf÷&Vw&÷VæC¢6öÆ÷'2çFW‡BÀ¢–æÆ–æT6öFT6öÆ÷#¢6öÆ÷'2çæVÄÆ–v‡BÀ¢&Æö6·V÷FT&÷&FW#¢6öÆ÷'2æ7F–öâÀ¢&Æö6·V÷FT&6¶w&÷VæC¢6öÆ÷'2çæVÄF&²À¢F&ÆT&÷&FW#¢6öÆ÷'2æ&÷&FW"À¢F&ÆT†VFW$&6¶w&÷VæC¢6öÆ÷'2çæVÄÆ–v‡BÀ¢F&ÆTÇE&÷t&6¶w&÷VæC¢6öÆ÷'2çæVÄF&²À¢F—f–FW#¢6öÆ÷'2æ&÷&FW"À¢ÖF„&6¶w&÷VæC¢6öÆ÷'2çæVÄF&²À¢ÖF„&÷&FW#¢6öÆ÷'2æ&÷&FW"À¢†–v†Æ–v‡EF†VÖS¢Ö&¶F÷väÆFW…F†VÖRæF&²‚’æ†–v†Æ–v‡EF†VÖRÀ¢“° ¢òòòF†RÖöFVÂ6FÆöwVR—2FVÆ–&W&FVÇ’6ÖÆÂf÷"F†Rf—'7B•†öæR4R2FW7Bà¢òòòf–ÆW2&RF÷væÆöFVB–çFòF†Rw2&—fFRÆ–6F–öâ7W÷'BF—&V7F÷'’à¦6Æ727GVG”ÖöFVÂ°¢6öç7B7GVG”ÖöFVÂ‡°¢&WV—&VBF†—2æ–BÀ¢&WV—&VBF†—2ææÖRÀ¢&WV—&VBF†—2ç&ÖWFW'2À¢&WV—&VBF†—2çVçBÀ¢&WV—&VBF†—2ç6—¦TÆ&VÂÀ¢&WV—&VBF†—2æW‡V7FVD'—FW2À¢&WV—&VBF†—2æf–ÆTæÖRÀ¢&WV—&VBF†—2æF÷væÆöEW&ÂÀ¢F†—2æ6öçFW‡E6—¦RÒ#C‚À¢Ò“° ¢f–æÂ7G&–ær–C°¢f–æÂ7G&–æræÖS°¢f–æÂ7G&–ær&ÖWFW'3°¢f–æÂ7G&–ærVçC°¢f–æÂ7G&–ær6—¦TÆ&VÃ°¢f–æÂ–çBW‡V7FVD'—FW3°¢f–æÂ7G&–ærf–ÆTæÖS°¢f–æÂ7G&–ærF÷væÆöEW&Ã°¢f–æÂ–çB6öçFW‡E6—¦S° ¢7FF–27GVG”ÖöFVÃò'”–B…7G&–æsò–B’°¢–b†–BÓÒçVÆÂ’&WGW&âçVÆÃ°¢f÷"†f–æÂÖöFVÂ–âÆÂ’°¢–b†ÖöFVÂæ–BÓÒ–B’&WGW&âÖöFVÃ°¢Ğ¢&WGW&âçVÆÃ°¢Ğ ¢7FF–26öç7BÆÂÒÅ7GVG”ÖöFVÃå°¢7GVG”ÖöFVÂ€¢–C¢wvVã2Óãf"×F¶ÒrÀ¢æÖS¢uvVã2ãd"rÀ¢&ÖWFW'3¢scÍ½ÒıÍ]-í"rÀ¢VçC¢uEôµôÒrÀ¢6—¦TÆ&VÃ¢sCƒB	Í	rÀ¢W‡V7FVD'—FW3¢CƒCÀ¢f–ÆTæÖS¢uvVåõvVã2Óãd"ÕEôµôÒævwVbrÀ¢F÷væÆöEW&Ã¢v‡GG3¢òö‡Vvv–ævf6Ræ6òö&'F÷w6¶’õvVåõvVã2Óãd"ÔtuTb÷&W6öÇfRöÖ–âõvVåõvVã2Óãd"ÕEôµôÒævwVbrÀ¢’À¢7GVG”ÖöFVÂ€¢–C¢wvVã#RÓãV"×F¶ÒrÀ¢æÖS¢uvVã"ãRãT"–ç7G'V7BrÀ¢&ÖWFW'3¢sÃRÍ½BıÍ]-í"rÀ¢VçC¢uEôµôÒrÀ¢6—¦TÆ&VÃ¢s“ƒb	Í	rÀ¢W‡V7FVD'—FW3¢“ƒcÀ¢f–ÆTæÖS¢uvVã"ãRÓãT"Ô–ç7G'V7BÕEôµôÒævwVbrÀ¢F÷væÆöEW&Ã¢v‡GG3¢òö‡Vvv–ævf6Ræ6òö&'F÷w6¶’õvVã"ãRÓãT"Ô–ç7G'V7BÔtuTb÷&W6öÇfRöÖ–âõvVã"ãRÓãT"Ô–ç7G'V7BÕEôµôÒævwVbrÀ¢’À¢7GVG”ÖöFVÂ€¢–C¢wvVã2Óãv"×F¶ÒrÀ¢æÖS¢uvVã2ãt"rÀ¢&ÖWFW'3¢sÃrÍ½BıÍ]-í"rÀ¢VçC¢uEôµôÒrÀ¢6—¦TÆ&VÃ¢sÃ#‚	=	rÀ¢W‡V7FVD'—FW3¢#ƒÀ¢f–ÆTæÖS¢uvVåõvVã2Óãt"ÕEôµôÒævwVbrÀ¢F÷væÆöEW&Ã¢v‡GG3¢òö‡Vvv–ævf6Ræ6òö&'F÷w6¶’õvVåõvVã2Óãt"ÔtuTb÷&W6öÇfRöÖ–âõvVåõvVã2Óãt"ÕEôµôÒævwVbrÀ¢’À¢Ó°§Ğ ¦6Æ72ÖöFVÄÆ–'&'•6W'f–6R°¢ÖöFVÄÆ–'&'•6W'f–6Råò‚“°¢7FF–2f–æÂ–ç7Fæ6RÒÖöFVÄÆ–'&'•6W'f–6Råò‚“° ¢‡GG6Æ–VçCòö7F—fT6Æ–VçC°¢&ööÂö6æ6VÅ&WVW7FVBÒfÇ6S° ¢gWGW&SÄF—&V7F÷'“âvWBöÖöFVÇ4F—&V7F÷'’7–æ2°¢f–æÂ7W÷'BÒv—BvWDÆ–6F–öå7W÷'DF—&V7F÷'’‚“°¢f–æÂF—&V7F÷'’ÒF—&V7F÷'’€¢rG·7W÷'BçF‡ÒGµÆFf÷&ÒçF…6W&F÷'ÖÖöFVÇ2rÀ¢“°¢–b‚v—BF—&V7F÷'’æW†—7G2‚’’v—BF—&V7F÷'’æ7&VFR‡&V7W'6—fS¢G'VR“°¢&WGW&âF—&V7F÷'“°¢Ğ ¢gWGW&SÄf–ÆSâf–ÆTf÷"…7GVG”ÖöFVÂÖöFVÂ’7–æ2°¢f–æÂF—&V7F÷'’Òv—BöÖöFVÇ4F—&V7F÷'“°¢&WGW&âf–ÆR‚rG¶F—&V7F÷'’çF‡ÒGµÆFf÷&ÒçF…6W&F÷'ÒG¶ÖöFVÂæf–ÆTæÖWÒr“°¢Ğ ¢gWGW&SÆ&ööÃâ—4F÷væÆöFVB…7GVG”ÖöFVÂÖöFVÂ’7–æ2Óà¢†v—Bf–ÆTf÷"†ÖöFVÂ’’æW†—7G2‚“° ¢gWGW&SÄÆ—7CÅ7GVG”ÖöFVÃãâF÷væÆöFVDÖöFVÇ2‚’7–æ2°¢f–æÂ&W7VÇBÒÅ7GVG”ÖöFVÃåµÓ°¢f÷"†f–æÂÖöFVÂ–â7GVG”ÖöFVÂæÆÂ’°¢–b†v—B—4F÷væÆöFVB†ÖöFVÂ’’&W7VÇBæFB†ÖöFVÂ“°¢Ğ¢&WGW&â&W7VÇC°¢Ğ ¢gWGW&SÅ7G&–æsóâ6VÆV7FVDÖöFVÄ–B‚’7–æ2°¢f–æÂ7W÷'BÒv—BvWDÆ–6F–öå7W÷'DF—&V7F÷'’‚“°¢f–æÂf–ÆRÒf–ÆR€¢rG·7W÷'BçF‡ÒGµÆFf÷&ÒçF…6W&F÷'Ö7F—fUöÖöFVÂçG‡BrÀ¢“°¢–b‚v—Bf–ÆRæW†—7G2‚’’&WGW&âçVÆÃ°¢f–æÂfÇVRÒ†v—Bf–ÆRç&VD57G&–ær‚’’çG&–Ò‚“°¢&WGW&âfÇVRæ—4V×G’òçVÆÂ¢fÇVS°¢Ğ ¢gWGW&SÇfö–Câ6VÆV7DÖöFVÂ…7G&–ærÖöFVÄ–B’7–æ2°¢f–æÂÖöFVÂÒ7GVG”ÖöFVÂæ'”–B†ÖöFVÄ–B“°¢–b†ÖöFVÂÓÒçVÆÂÇÂv—B—4F÷væÆöFVB†ÖöFVÂ’’°¢F‡&÷r7FFTW'&÷"‚}
-İ}½­}’İ-2ÍíM]½Ââr“°¢Ğ¢f–æÂ7W·×Îí¢G§²ÚîÆ­yĞ                           const SizedBox(height: 13),
+import 'dart:async';
+import 'dart:io';
+import 'dart:ui';
+
+import 'package:flutter/material.dart';
+import 'package:flutter/services.dart';
+import 'package:image_picker/image_picker.dart';
+import 'package:llamadart/llamadart.dart';
+import 'package:markdown_latex/markdown_latex.dart';
+import 'package:path_provider/path_provider.dart';
+
+import 'chat_storage.dart';
+import 'photo_text_recognition.dart';
+
+void main() {
+  runApp(const StudyFlowApp());
+}
+
+/// StudyFlow prototype with an optional first-run download of a local GGUF model.
+class StudyFlowApp extends StatelessWidget {
+  const StudyFlowApp({super.key});
+
+  @override
+  Widget build(BuildContext context) {
+    return MaterialApp(
+      title: 'StudyFlow',
+      debugShowCheckedModeBanner: false,
+      theme: ThemeData(
+        brightness: Brightness.dark,
+        useMaterial3: true,
+        scaffoldBackgroundColor: AppColors.background,
+        colorScheme: const ColorScheme.dark(
+          primary: AppColors.action,
+          secondary: AppColors.action,
+          surface: AppColors.panel,
+        ),
+        splashColor: Colors.white10,
+        highlightColor: Colors.white10,
+      ),
+      home: const HomeScreen(),
+    );
+  }
+}
+
+class AppColors {
+  // The visual direction is graphite/monochrome, matching the reference.
+  static const background = Color(0xFF202020);
+  static const panel = Color(0xFF2B2B2B);
+  static const panelDark = Color(0xFF171717);
+  static const panelLight = Color(0xFF353535);
+  static const border = Color(0xFF494949);
+  static const text = Color(0xFFF2F2F2);
+  static const muted = Color(0xFF9A9A9A);
+  static const action = Color(0xFF3157B7);
+  static const thinking = Color(0xFF25256F);
+}
+
+final _studyMarkdownTheme = MarkdownLatexTheme(
+  brightness: Brightness.dark,
+  background: Colors.transparent,
+  surface: AppColors.panel,
+  onSurface: AppColors.text,
+  primary: AppColors.action,
+  codeBackground: AppColors.panelDark,
+  codeForeground: AppColors.text,
+  inlineCodeColor: AppColors.panelLight,
+  blockquoteBorder: AppColors.action,
+  blockquoteBackground: AppColors.panelDark,
+  tableBorder: AppColors.border,
+  tableHeaderBackground: AppColors.panelLight,
+  tableAltRowBackground: AppColors.panelDark,
+  divider: AppColors.border,
+  mathBackground: AppColors.panelDark,
+  mathBorder: AppColors.border,
+  highlightTheme: MarkdownLatexTheme.dark().highlightTheme,
+);
+
+/// The model catalogue is deliberately small for the first iPhone SE 3 test.
+/// Files are downloaded into the app's private Application Support directory.
+class StudyModel {
+  const StudyModel({
+    required this.id,
+    required this.name,
+    required this.parameters,
+    required this.quant,
+    required this.sizeLabel,
+    required this.expectedBytes,
+    required this.fileName,
+    required this.downloadUrl,
+    this.contextSize = 2048,
+  });
+
+  final String id;
+  final String name;
+  final String parameters;
+  final String quant;
+  final String sizeLabel;
+  final int expectedBytes;
+  final String fileName;
+  final String downloadUrl;
+  final int contextSize;
+
+  static StudyModel? byId(String? id) {
+    if (id == null) return null;
+    for (final model in all) {
+      if (model.id == id) return model;
+    }
+    return null;
+  }
+
+  static const all = <StudyModel>[
+    StudyModel(
+      id: 'qwen3-0.6b-q4km',
+      name: 'Qwen3 0.6B',
+      parameters: '600 Ğ¼Ğ»Ğ½ Ğ¿Ğ°Ñ€Ğ°Ğ¼ĞµÑ‚Ñ€Ğ¾Ğ²',
+      quant: 'Q4_K_M',
+      sizeLabel: '484 ĞœĞ‘',
+      expectedBytes: 484000000,
+      fileName: 'Qwen_Qwen3-0.6B-Q4_K_M.gguf',
+      downloadUrl: 'https://huggingface.co/bartowski/Qwen_Qwen3-0.6B-GGUF/resolve/main/Qwen_Qwen3-0.6B-Q4_K_M.gguf',
+    ),
+    StudyModel(
+      id: 'qwen25-1.5b-q4km',
+      name: 'Qwen2.5 1.5B Instruct',
+      parameters: '1,5 Ğ¼Ğ»Ñ€Ğ´ Ğ¿Ğ°Ñ€Ğ°Ğ¼ĞµÑ‚Ñ€Ğ¾Ğ²',
+      quant: 'Q4_K_M',
+      sizeLabel: '986 ĞœĞ‘',
+      expectedBytes: 986000000,
+      fileName: 'Qwen2.5-1.5B-Instruct-Q4_K_M.gguf',
+      downloadUrl: 'https://huggingface.co/bartowski/Qwen2.5-1.5B-Instruct-GGUF/resolve/main/Qwen2.5-1.5B-Instruct-Q4_K_M.gguf',
+    ),
+    StudyModel(
+      id: 'qwen3-1.7b-q4km',
+      name: 'Qwen3 1.7B',
+      parameters: '1,7 Ğ¼Ğ»Ñ€Ğ´ Ğ¿Ğ°Ñ€Ğ°Ğ¼ĞµÑ‚Ñ€Ğ¾Ğ²',
+      quant: 'Q4_K_M',
+      sizeLabel: '1,28 Ğ“Ğ‘',
+      expectedBytes: 1280000000,
+      fileName: 'Qwen_Qwen3-1.7B-Q4_K_M.gguf',
+      downloadUrl: 'https://huggingface.co/bartowski/Qwen_Qwen3-1.7B-GGUF/resolve/main/Qwen_Qwen3-1.7B-Q4_K_M.gguf',
+    ),
+  ];
+}
+
+class ModelLibraryService {
+  ModelLibraryService._();
+  static final instance = ModelLibraryService._();
+
+  HttpClient? _activeClient;
+  bool _cancelRequested = false;
+
+  Future<Directory> get _modelsDirectory async {
+    final support = await getApplicationSupportDirectory();
+    final directory = Directory(
+      '${support.path}${Platform.pathSeparator}models',
+    );
+    if (!await directory.exists()) await directory.create(recursive: true);
+    return directory;
+  }
+
+  Future<File> fileFor(StudyModel model) async {
+    final directory = await _modelsDirectory;
+    return File('${directory.path}${Platform.pathSeparator}${model.fileName}');
+  }
+
+  Future<bool> isDownloaded(StudyModel model) async =>
+      (await fileFor(model)).exists();
+
+  Future<List<StudyModel>> downloadedModels() async {
+    final result = <StudyModel>[];
+    for (final model in StudyModel.all) {
+      if (await isDownloaded(model)) result.add(model);
+    }
+    return result;
+  }
+
+  Future<String?> selectedModelId() async {
+    final support = await getApplicationSupportDirectory();
+    final file = File(
+      '${support.path}${Platform.pathSeparator}active_model.txt',
+    );
+    if (!await file.exists()) return null;
+    final value = (await file.readAsString()).trim();
+    return value.isEmpty ? null : value;
+  }
+
+  Future<void> selectModel(String modelId) async {
+    final model = StudyModel.byId(modelId);
+    if (model == null || !await isDownloaded(model)) {
+      throw StateError('Ğ¡Ğ½Ğ°Ñ‡Ğ°Ğ»Ğ° ÑĞºĞ°Ñ‡Ğ°Ğ¹ ÑÑ‚Ñƒ Ğ¼Ğ¾Ğ´ĞµĞ»ÑŒ.');
+    }
+    final support = await getApplicationSupportDirectory();
+    final file = File(
+      '${support.path}${Platform.pathSeparator}active_model.txt',
+    );
+    await file.writeAsString(modelId, flush: true);
+  }
+
+  Future<void> download(
+    StudyModel model, {
+    required ValueChanged<double> onProgress,
+  }) async {
+    if (_activeClient != null)
+      throw StateError('Ğ”Ñ€ÑƒĞ³Ğ°Ñ Ğ·Ğ°Ğ³Ñ€ÑƒĞ·ĞºĞ° ÑƒĞ¶Ğµ Ğ²Ñ‹Ğ¿Ğ¾Ğ»Ğ½ÑĞµÑ‚ÑÑ.');
+
+    final target = await fileFor(model);
+    if (await target.exists()) return;
+    final partial = File('${target.path}.part');
+    if (await partial.exists()) await partial.delete();
+
+    final client = HttpClient()
+      ..connectionTimeout = const Duration(seconds: 30);
+    _activeClient = client;
+    _cancelRequested = false;
+
+    try {
+      final request = await client.getUrl(Uri.parse(model.downloadUrl));
+      request.followRedirects = true;
+      request.headers.set(HttpHeaders.userAgentHeader, 'StudyFlow/0.1');
+      final response = await request.close();
+      if (response.statusCode != HttpStatus.ok) {
+        throw HttpException(
+          'Ğ¡ĞµÑ€Ğ²ĞµÑ€ Ğ²ĞµÑ€Ğ½ÑƒĞ» HTTP ${response.statusCode}.',
+          uri: Uri.parse(model.downloadUrl),
+        );
+      }
+
+      final knownContentLength = response.contentLength;
+      final total = knownContentLength > 0
+          ? knownContentLength
+          : model.expectedBytes;
+      var received = 0;
+      final sink = partial.openWrite();
+      try {
+        await for (final chunk in response) {
+          if (_cancelRequested) throw const _DownloadCancelled();
+          sink.add(chunk);
+          received += chunk.length;
+          onProgress((received / total).clamp(0.0, 1.0));
+        }
+        await sink.flush();
+      } finally {
+        await sink.close();
+      }
+
+      if (_cancelRequested) throw const _DownloadCancelled();
+      // Validate only against the server's actual Content-Length. Catalogue sizes
+      // are rounded and must never reject a valid completed download.
+      if (knownContentLength > 0 && received < knownContentLength * 0.98) {
+        throw HttpException(
+          'Ğ—Ğ°Ğ³Ñ€ÑƒĞ·ĞºĞ° Ğ·Ğ°Ğ²ĞµÑ€ÑˆĞ¸Ğ»Ğ°ÑÑŒ Ñ€Ğ°Ğ½ÑŒÑˆĞµ Ğ²Ñ€ĞµĞ¼ĞµĞ½Ğ¸: ${(received / (1024 * 1024)).toStringAsFixed(1)} ĞœĞ‘ Ğ¸Ğ· ${(knownContentLength / (1024 * 1024)).toStringAsFixed(1)} ĞœĞ‘.',
+        );
+      }
+      if (await target.exists()) await target.delete();
+      await partial.rename(target.path);
+      onProgress(1);
+    } catch (error) {
+      if (await partial.exists()) await partial.delete();
+      if (_cancelRequested) throw const _DownloadCancelled();
+      rethrow;
+    } finally {
+      client.close(force: true);
+      _activeClient = null;
+      _cancelRequested = false;
+    }
+  }
+
+  Future<void> cancelDownload() async {
+    _cancelRequested = true;
+    _activeClient?.close(force: true);
+  }
+
+  Future<void> deleteModel(StudyModel model) async {
+    final file = await fileFor(model);
+    if (await file.exists()) await file.delete();
+    final selected = await selectedModelId();
+    if (selected == model.id) {
+      final support = await getApplicationSupportDirectory();
+      final activeFile = File(
+        '${support.path}${Platform.pathSeparator}active_model.txt',
+      );
+      if (await activeFile.exists()) await activeFile.delete();
+    }
+  }
+}
+
+class _DownloadCancelled implements Exception {
+  const _DownloadCancelled();
+  @override
+  String toString() => 'Ğ—Ğ°Ğ³Ñ€ÑƒĞ·ĞºĞ° Ğ¾Ñ‚Ğ¼ĞµĞ½ĞµĞ½Ğ°.';
+}
+
+/// Loads exactly one GGUF model into memory at a time.
+/// The engine is released when the user leaves a chat to keep RAM available.
+class LocalAiService {
+  LocalAiService._();
+  static final instance = LocalAiService._();
+
+  LlamaEngine? _engine;
+  String? _loadedModelId;
+  Future<void>? _loadInProgress;
+
+  bool get isLoaded => _engine?.isReady ?? false;
+
+  Future<void> loadModel(StudyModel model) async {
+    final pending = _loadInProgress;
+    if (pending != null) await pending;
+    if (_engine != null && _loadedModelId == model.id && _engine!.isReady)
+      return;
+    if (_engine != null) await unload();
+
+    final operation = _load(model);
+    _loadInProgress = operation;
+    try {
+      await operation;
+    } finally {
+      if (identical(_loadInProgress, operation)) _loadInProgress = null;
+    }
+  }
+
+  Future<void> _load(StudyModel model) async {
+    final file = await ModelLibraryService.instance.fileFor(model);
+    if (!await file.exists())
+      throw StateError(
+        'Ğ¤Ğ°Ğ¹Ğ» Ğ¼Ğ¾Ğ´ĞµĞ»Ğ¸ Ğ½Ğµ Ğ½Ğ°Ğ¹Ğ´ĞµĞ½. ĞÑ‚ĞºÑ€Ğ¾Ğ¹ Ğ½Ğ°ÑÑ‚Ñ€Ğ¾Ğ¹ĞºĞ¸ Ğ¸ ÑĞºĞ°Ñ‡Ğ°Ğ¹ Ğ¼Ğ¾Ğ´ĞµĞ»ÑŒ.',
+      );
+
+    final engine = await LlamaEngine.load(
+      LlamaModel(ModelSource.path(file.path)),
+      params: ModelParams(contextSize: model.contextSize, gpuLayers: 99),
+    );
+    _engine = engine;
+    _loadedModelId = model.id;
+  }
+
+  Stream<String> generate({
+    required List<ChatMessage> history,
+    required StudyModel model,
+    required bool thinking,
+    required ValueChanged<LlamaGenerationUsage> onUsage,
+  }) async* {
+    await loadModel(model);
+    final engine = _engine;
+    if (engine == null) throw StateError('ĞœĞ¾Ğ´ĞµĞ»ÑŒ Ğ½Ğµ Ğ·Ğ°Ğ³Ñ€ÑƒĞ¶ĞµĞ½Ğ°.');
+
+    final messages = <LlamaChatMessage>[
+      const LlamaChatMessage.fromText(
+        role: LlamaChatRole.system,
+        text:
+            'Ğ¢Ñ‹ â€” StudyFlow, Ğ»Ğ°ĞºĞ¾Ğ½Ğ¸Ñ‡Ğ½Ñ‹Ğ¹ ÑƒÑ‡ĞµĞ±Ğ½Ñ‹Ğ¹ Ğ¿Ğ¾Ğ¼Ğ¾Ñ‰Ğ½Ğ¸Ğº. ĞÑ‚Ğ²ĞµÑ‡Ğ°Ğ¹ Ğ¿Ğ¾-Ñ€ÑƒÑÑĞºĞ¸. '
+            'ĞĞµ Ğ½Ğ°Ñ‡Ğ¸Ğ½Ğ°Ğ¹ Ñ Ğ¿Ñ€Ğ¸Ğ²ĞµÑ‚ÑÑ‚Ğ²Ğ¸Ğ¹ Ğ¸ Ğ²Ğ²Ğ¾Ğ´Ğ½Ñ‹Ñ… Ñ„Ñ€Ğ°Ğ·. Ğ¡Ñ€Ğ°Ğ·Ñƒ Ğ¿ĞµÑ€ĞµÑ…Ğ¾Ğ´Ğ¸ Ğº Ñ€ĞµÑˆĞµĞ½Ğ¸Ñ. '
+            'ĞŸĞ¾ĞºĞ°Ğ·Ñ‹Ğ²Ğ°Ğ¹ Ñ‚Ğ¾Ğ»ÑŒĞºĞ¾ Ğ½ĞµĞ¾Ğ±Ñ…Ğ¾Ğ´Ğ¸Ğ¼Ñ‹Ğµ ÑˆĞ°Ğ³Ğ¸ Ğ¸ Ñ‡Ñ‘Ñ‚ĞºĞ¸Ğ¹ Ğ¸Ñ‚Ğ¾Ğ³. ĞĞµ Ğ²Ñ‹Ğ´ÑƒĞ¼Ñ‹Ğ²Ğ°Ğ¹ Ğ´Ğ°Ğ½Ğ½Ñ‹Ğµ; '
+            'ĞµÑĞ»Ğ¸ ÑƒÑĞ»Ğ¾Ğ²Ğ¸Ğµ Ğ½ĞµĞ¿Ğ¾Ğ»Ğ½Ğ¾Ğµ Ğ¸Ğ»Ğ¸ Ğ½ĞµĞ¿Ğ¾Ğ½ÑÑ‚Ğ½Ğ¾Ğµ, ĞºĞ¾Ñ€Ğ¾Ñ‚ĞºĞ¾ ÑƒÑ‚Ğ¾Ñ‡Ğ½Ğ¸ ÑÑ‚Ğ¾.',
+      ),
+      ...history.map((message) {
+        final promptText = message.ocrText == null
+            ? message.text
+            : '${message.text.isEmpty ? 'ĞŸÑ€Ğ¾Ñ‡Ğ¸Ñ‚Ğ°Ğ¹ Ğ¸ Ğ¿Ğ¾Ğ¼Ğ¾Ğ³Ğ¸ Ñ€Ğ°Ğ·Ğ¾Ğ±Ñ€Ğ°Ñ‚ÑŒÑÑ Ñ Ñ‚ĞµĞºÑÑ‚Ğ¾Ğ¼ Ğ½Ğ° Ñ„Ğ¾Ñ‚Ğ¾.' : message.text}\n\n'
+                  'Ğ Ğ°ÑĞ¿Ğ¾Ğ·Ğ½Ğ°Ğ½Ğ½Ñ‹Ğ¹ Ñ‚ĞµĞºÑÑ‚ Ğ½Ğ° Ñ„Ğ¾Ñ‚Ğ¾:\n${message.ocrText}';
+        return LlamaChatMessage.fromText(
+          role: message.isUser ? LlamaChatRole.user : LlamaChatRole.assistant,
+          text: promptText,
+        );
+      }),
+    ];
+
+    await for (final chunk in engine.create(
+      messages,
+      params: GenerationParams(
+        maxTokens: thinking ? 384 : 192,
+        temp: thinking ? 0.55 : 0.7,
+        topP: thinking ? 0.9 : 0.8,
+      ),
+      enableThinking: thinking,
+    )) {
+      final usage = chunk.usage;
+      if (usage != null) onUsage(usage);
+      if (chunk.text.isNotEmpty) yield chunk.text;
+    }
+  }
+
+  Future<void> unload() async {
+    final pending = _loadInProgress;
+    if (pending != null) {
+      try {
+        await pending;
+      } catch (_) {
+        // A failed load leaves no usable engine to dispose.
+      }
+    }
+    final engine = _engine;
+    _engine = null;
+    _loadedModelId = null;
+    if (engine != null && !engine.isDisposed) await engine.dispose();
+  }
+}
+
+class HomeScreen extends StatefulWidget {
+  const HomeScreen({super.key});
+
+  @override
+  State<HomeScreen> createState() => _HomeScreenState();
+}
+
+class _HomeScreenState extends State<HomeScreen> {
+  List<StudyChat> _chats = [];
+  bool _loading = true;
+
+  @override
+  void initState() {
+    super.initState();
+    _refreshChats();
+  }
+
+  Future<void> _refreshChats() async {
+    try {
+      final chats = await ChatStorageService.instance.loadChats();
+      if (!mounted) return;
+      setState(() {
+        _chats = chats;
+        _loading = false;
+      });
+    } catch (error) {
+      if (!mounted) return;
+      setState(() => _loading = false);
+      ScaffoldMessenger.of(context).showSnackBar(
+        SnackBar(content: Text('ĞĞµ ÑƒĞ´Ğ°Ğ»Ğ¾ÑÑŒ Ğ·Ğ°Ğ³Ñ€ÑƒĞ·Ğ¸Ñ‚ÑŒ Ğ¸ÑÑ‚Ğ¾Ñ€Ğ¸Ñ: $error')),
+      );
+    }
+  }
+
+  Future<void> _openNewChat() async {
+    await Navigator.of(
+      context,
+    ).push<void>(MaterialPageRoute<void>(builder: (_) => const ChatScreen()));
+    await _refreshChats();
+  }
+
+  Future<void> _openSettings() async {
+    await Navigator.of(context).push<void>(
+      MaterialPageRoute<void>(builder: (_) => const SettingsScreen()),
+    );
+  }
+
+  Future<void> _openExistingChat(StudyChat chat) async {
+    await Navigator.of(context).push<void>(
+      MaterialPageRoute<void>(builder: (_) => ChatScreen(chatId: chat.id)),
+    );
+    await _refreshChats();
+  }
+
+  Future<void> _deleteChat(StudyChat chat) async {
+    final confirmed = await showDialog<bool>(
+      context: context,
+      builder: (dialogContext) => AlertDialog(
+        backgroundColor: AppColors.panel,
+        title: const Text(
+          'Ğ£Ğ´Ğ°Ğ»Ğ¸Ñ‚ÑŒ Ñ‡Ğ°Ñ‚?',
+          style: TextStyle(color: AppColors.text),
+        ),
+        content: Text(
+          'Â«${chat.title}Â» Ğ¸ Ğ¿Ñ€Ğ¸ĞºÑ€ĞµĞ¿Ğ»Ñ‘Ğ½Ğ½Ñ‹Ğµ Ñ„Ğ¾Ñ‚Ğ¾ Ğ±ÑƒĞ´ÑƒÑ‚ ÑƒĞ´Ğ°Ğ»ĞµĞ½Ñ‹ Ñ ÑƒÑÑ‚Ñ€Ğ¾Ğ¹ÑÑ‚Ğ²Ğ°.',
+        ),
+        actions: [
+          TextButton(
+            onPressed: () => Navigator.pop(dialogContext, false),
+            child: const Text('ĞÑ‚Ğ¼ĞµĞ½Ğ°'),
+          ),
+          FilledButton(
+            onPressed: () => Navigator.pop(dialogContext, true),
+            child: const Text('Ğ£Ğ´Ğ°Ğ»Ğ¸Ñ‚ÑŒ'),
+          ),
+        ],
+      ),
+    );
+    if (confirmed != true) return;
+    await ChatStorageService.instance.deleteChat(chat);
+    await _refreshChats();
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    return Scaffold(
+      backgroundColor: AppColors.background,
+      body: SafeArea(
+        child: Center(
+          child: ConstrainedBox(
+            constraints: const BoxConstraints(maxWidth: 620),
+            child: Padding(
+              padding: const EdgeInsets.fromLTRB(17, 18, 17, 16),
+              child: Column(
+                crossAxisAlignment: CrossAxisAlignment.stretch,
+                children: [
+                  Row(
+                    crossAxisAlignment: CrossAxisAlignment.center,
+                    children: [
+                      const Expanded(child: _AnimatedBrand()),
+                      _SquareIconButton(
+                        icon: Icons.add_rounded,
+                        tooltip: 'ĞĞ¾Ğ²Ñ‹Ğ¹ Ñ‡Ğ°Ñ‚',
+                        onTap: _openNewChat,
+                        size: 44,
+                      ),
+                    ],
+                  ),
+                  const SizedBox(height: 27),
+                  const Text(
+                    'Ğ§Ğ°Ñ‚Ñ‹:',
+                    style: TextStyle(
+                      color: AppColors.text,
+                      fontSize: 25,
+                      height: 1.1,
+                      fontWeight: FontWeight.w400,
+                      letterSpacing: -0.5,
+                    ),
+                  ),
+                  const SizedBox(height: 12),
+                  Expanded(
+                    child: _loading
+                        ? const Center(
+                            child: CircularProgressIndicator(
+                              color: AppColors.muted,
+                            ),
+                          )
+                        : _chats.isEmpty
+                        ? const Center(
+                            child: Text(
+                              'Ğ—Ğ´ĞµÑÑŒ Ğ¿Ğ¾ÑĞ²ÑÑ‚ÑÑ Ñ‚Ğ²Ğ¾Ğ¸ Ñ‡Ğ°Ñ‚Ñ‹',
+                              style: TextStyle(
+                                color: AppColors.muted,
+                                fontSize: 14,
+                              ),
+                            ),
+                          )
+                        : ListView.separated(
+                            padding: EdgeInsets.zero,
+                            itemCount: _chats.length,
+                            separatorBuilder: (_, __) =>
+                                const SizedBox(height: 9),
+                            itemBuilder: (context, index) {
+                              final chat = _chats[index];
+                              return _ChatTile(
+                                chat: chat,
+                                onTap: () => _openExistingChat(chat),
+                                onDelete: () => _deleteChat(chat),
+                              );
+                            },
+                          ),
+                  ),
+                  const SizedBox(height: 12),
+                  _FlatButton(
+                    onTap: _openSettings,
+                    height: 58,
+                    child: const Row(
+                      children: [
+                        Icon(
+                          Icons.settings_outlined,
+                          color: AppColors.muted,
+                          size: 21,
+                        ),
+                        SizedBox(width: 11),
+                        Text(
+                          'ĞĞ°ÑÑ‚Ñ€Ğ¾Ğ¸Ñ‚ÑŒ StudyFlow',
+                          style: TextStyle(color: AppColors.text, fontSize: 17),
+                        ),
+                        Spacer(),
+                        Icon(
+                          Icons.chevron_right_rounded,
+                          color: AppColors.muted,
+                        ),
+                      ],
+                    ),
+                  ),
+                ],
+              ),
+            ),
+          ),
+        ),
+      ),
+    );
+  }
+}
+
+class _AnimatedBrand extends StatefulWidget {
+  const _AnimatedBrand();
+
+  @override
+  State<_AnimatedBrand> createState() => _AnimatedBrandState();
+}
+
+class _AnimatedBrandState extends State<_AnimatedBrand>
+    with SingleTickerProviderStateMixin {
+  late final AnimationController _controller;
+  late final Animation<double> _fade;
+  late final Animation<Offset> _slide;
+
+  @override
+  void initState() {
+    super.initState();
+    _controller = AnimationController(
+      vsync: this,
+      duration: const Duration(milliseconds: 650),
+    )..forward();
+    _fade = CurvedAnimation(parent: _controller, curve: Curves.easeOut);
+    _slide = Tween<Offset>(
+      begin: const Offset(-0.035, 0),
+      end: Offset.zero,
+    ).animate(CurvedAnimation(parent: _controller, curve: Curves.easeOutCubic));
+  }
+
+  @override
+  void dispose() {
+    _controller.dispose();
+    super.dispose();
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    return FadeTransition(
+      opacity: _fade,
+      child: SlideTransition(
+        position: _slide,
+        child: Row(
+          crossAxisAlignment: CrossAxisAlignment.end,
+          children: [
+            const Text(
+              'StudyFlow',
+              style: TextStyle(
+                color: AppColors.text,
+                fontSize: 34,
+                height: 1,
+                fontWeight: FontWeight.w400,
+                letterSpacing: -1.5,
+              ),
+            ),
+            const SizedBox(width: 5),
+            Padding(
+              padding: const EdgeInsets.only(bottom: 3),
+              child: Text(
+                'BETA',
+                style: TextStyle(
+                  color: AppColors.text.withValues(alpha: 0.78),
+                  fontSize: 11,
+                  fontWeight: FontWeight.w500,
+                ),
+              ),
+            ),
+          ],
+        ),
+      ),
+    );
+  }
+}
+
+class _ChatTile extends StatelessWidget {
+  const _ChatTile({
+    required this.chat,
+    required this.onTap,
+    required this.onDelete,
+  });
+
+  final StudyChat chat;
+  final VoidCallback onTap;
+  final VoidCallback onDelete;
+
+  @override
+  Widget build(BuildContext context) {
+    return _FlatButton(
+      onTap: onTap,
+      height: 67,
+      color: AppColors.panel,
+      padding: const EdgeInsets.symmetric(horizontal: 14, vertical: 10),
+      child: Row(
+        children: [
+          Expanded(
+            child: Column(
+              crossAxisAlignment: CrossAxisAlignment.start,
+              mainAxisAlignment: MainAxisAlignment.center,
+              children: [
+                Text(
+                  chat.title,
+                  maxLines: 1,
+                  overflow: TextOverflow.ellipsis,
+                  style: const TextStyle(
+                    color: AppColors.text,
+                    fontSize: 17,
+                    fontWeight: FontWeight.w400,
+                  ),
+                ),
+                const SizedBox(height: 3),
+                Text(
+                  chat.preview,
+                  maxLines: 1,
+                  overflow: TextOverflow.ellipsis,
+                  style: const TextStyle(color: AppColors.muted, fontSize: 11),
+                ),
+              ],
+            ),
+          ),
+          IconButton(
+            tooltip: 'Ğ£Ğ´Ğ°Ğ»Ğ¸Ñ‚ÑŒ Ñ‡Ğ°Ñ‚',
+            visualDensity: VisualDensity.compact,
+            onPressed: onDelete,
+            icon: const Icon(
+              Icons.delete_outline_rounded,
+              color: AppColors.muted,
+              size: 19,
+            ),
+          ),
+        ],
+      ),
+    );
+  }
+}
+
+class _FlatButton extends StatelessWidget {
+  const _FlatButton({
+    required this.onTap,
+    required this.child,
+    this.height,
+    this.color = AppColors.panel,
+    this.radius = 5,
+    this.padding = const EdgeInsets.symmetric(horizontal: 13, vertical: 10),
+    this.borderColor,
+  });
+
+  final VoidCallback onTap;
+  final Widget child;
+  final double? height;
+  final Color color;
+  final double radius;
+  final EdgeInsetsGeometry padding;
+  final Color? borderColor;
+
+  @override
+  Widget build(BuildContext context) {
+    return Material(
+      color: color,
+      borderRadius: BorderRadius.circular(radius),
+      child: InkWell(
+        onTap: onTap,
+        borderRadius: BorderRadius.circular(radius),
+        child: Container(
+          height: height,
+          padding: padding,
+          decoration: BoxDecoration(
+            borderRadius: BorderRadius.circular(radius),
+            border: borderColor == null
+                ? null
+                : Border.all(color: borderColor!),
+          ),
+          child: child,
+        ),
+      ),
+    );
+  }
+}
+
+class _SquareIconButton extends StatelessWidget {
+  const _SquareIconButton({
+    required this.icon,
+    required this.onTap,
+    required this.tooltip,
+    this.size = 44,
+    this.color = AppColors.panelDark,
+    this.iconColor = AppColors.text,
+  });
+
+  final IconData icon;
+  final VoidCallback onTap;
+  final String tooltip;
+  final double size;
+  final Color color;
+  final Color iconColor;
+
+  @override
+  Widget build(BuildContext context) {
+    return Tooltip(
+      message: tooltip,
+      child: Material(
+        color: color,
+        shape: const CircleBorder(),
+        child: InkWell(
+          customBorder: const CircleBorder(),
+          onTap: onTap,
+          child: SizedBox(
+            width: size,
+            height: size,
+            child: Icon(icon, size: 23, color: iconColor),
+          ),
+        ),
+      ),
+    );
+  }
+}
+
+class ChatScreen extends StatefulWidget {
+  const ChatScreen({super.key, this.chatId});
+
+  final String? chatId;
+
+  @override
+  State<ChatScreen> createState() => _ChatScreenState();
+}
+
+class _ChatScreenState extends State<ChatScreen>
+    with SingleTickerProviderStateMixin {
+  static const _followUpHints = [
+    'Ğ£Ñ‚Ğ¾Ñ‡Ğ½Ğ¸Ñ‚ÑŒ Ğ¸Ğ´ĞµÑâ€¦',
+    'Ğ”Ğ¾Ğ¿Ğ¾Ğ»Ğ½Ğ¸Ñ‚ÑŒ ĞºĞ¾Ğ½Ñ‚ĞµĞºÑÑ‚â€¦',
+    'Ğ—Ğ°Ğ¿Ğ»Ğ°Ğ½Ğ¸Ñ€Ğ¾Ğ²Ğ°Ñ‚ÑŒ ÑÑ‚Ğ¾â€¦',
+    'ĞŸĞ¾Ğ¿Ñ€Ğ¾ÑĞ¸Ñ‚ÑŒ Ğ¿Ñ€Ğ¸Ğ¼ĞµÑ€â€¦',
+    'Ğ Ğ°Ğ·Ğ¾Ğ±Ñ€Ğ°Ñ‚ÑŒ Ğ¿Ğ¾ ÑˆĞ°Ğ³Ğ°Ğ¼â€¦',
+    'Ğ¡Ğ¿Ñ€Ğ¾ÑĞ¸Ñ‚ÑŒ Ğ¸Ğ½Ğ°Ñ‡Ğµâ€¦',
+  ];
+
+  final TextEditingController _inputController = TextEditingController();
+  final ScrollController _scrollController = ScrollController();
+  final List<ChatMessage> _messages = [];
+  final ImagePicker _imagePicker = ImagePicker();
+  late final AnimationController _introController;
+  late final String _chatId;
+  bool _thinkingMode = false;
+  bool _isGenerating = false;
+  bool _loadingChat = false;
+  String _generationStatus = 'ĞŸĞ¾Ğ´Ğ³Ğ¾Ñ‚Ğ¾Ğ²ĞºĞ°â€¦';
+  String _title = 'ĞĞ¾Ğ²Ñ‹Ğ¹ Ñ‡Ğ°Ñ‚';
+  String _composerHint = 'ĞĞ°Ñ‡Ğ°Ñ‚ÑŒ Ğ¸ÑÑĞ»ĞµĞ´Ğ¾Ğ²Ğ°Ğ½Ğ¸Ğµâ€¦';
+  String? _pendingImagePath;
+  Timer? _hintTimer;
+  int _hintIndex = 0;
+  Offset? _pointerDownPosition;
+
+  @override
+  void initState() {
+    super.initState();
+    _chatId = widget.chatId ?? ChatStorageService.instance.newId();
+    _introController = AnimationController(
+      vsync: this,
+      duration: const Duration(milliseconds: 900),
+    )..forward();
+    if (widget.chatId != null) _loadChat();
+  }
+
+  Future<void> _loadChat() async {
+    setState(() => _loadingChat = true);
+    try {
+      final chats = await ChatStorageService.instance.loadChats();
+      final matches = chats.where((item) => item.id == widget.chatId);
+      final chat = matches.isEmpty ? null : matches.first;
+      if (!mounted) return;
+      if (chat != null) {
+        setState(() {
+          _messages
+            ..clear()
+            ..addAll(chat.messages);
+          _title = chat.title;
+          _composerHint = _messages.isEmpty
+              ? 'ĞĞ°Ñ‡Ğ°Ñ‚ÑŒ Ğ¸ÑÑĞ»ĞµĞ´Ğ¾Ğ²Ğ°Ğ½Ğ¸Ğµâ€¦'
+              : _followUpHints.first;
+        });
+        if (_messages.isNotEmpty) _introController.value = 1;
+        _scrollToBottom();
+      }
+    } catch (error) {
+      if (mounted) {
+        ScaffoldMessenger.of(context).showSnackBar(
+          SnackBar(content: Text('ĞĞµ ÑƒĞ´Ğ°Ğ»Ğ¾ÑÑŒ Ğ¾Ñ‚ĞºÑ€Ñ‹Ñ‚ÑŒ Ñ‡Ğ°Ñ‚: $error')),
+        );
+      }
+    } finally {
+      if (mounted) setState(() => _loadingChat = false);
+    }
+  }
+
+  void _startHintCycle() {
+    if (_hintTimer != null) return;
+    setState(() {
+      _composerHint = _followUpHints[_hintIndex];
+      _hintIndex = (_hintIndex + 1) % _followUpHints.length;
+    });
+    _hintTimer = Timer.periodic(const Duration(seconds: 4), (_) {
+      if (!mounted) return;
+      setState(() {
+        _composerHint = _followUpHints[_hintIndex];
+        _hintIndex = (_hintIndex + 1) % _followUpHints.length;
+      });
+    });
+  }
+
+  String _titleForMessages() {
+    final userMessages = _messages.where((message) => message.isUser);
+    final firstUserMessage = userMessages.isEmpty ? null : userMessages.first;
+    if (firstUserMessage == null) return 'ĞĞ¾Ğ²Ñ‹Ğ¹ Ñ‡Ğ°Ñ‚';
+    final source = firstUserMessage.text.trim().isNotEmpty
+        ? firstUserMessage.text.trim()
+        : (firstUserMessage.ocrText?.trim().isNotEmpty ?? false)
+        ? firstUserMessage.ocrText!.trim()
+        : 'Ğ¤Ğ¾Ñ‚Ğ¾';
+    final title = source.replaceAll(RegExp(r'\s+'), ' ');
+    return title.length <= 38 ? title : '${title.substring(0, 37)}â€¦';
+  }
+
+  Future<void> _persistChat() async {
+    if (_messages.isEmpty) return;
+    _title = _titleForMessages();
+    try {
+      await ChatStorageService.instance.saveChat(
+        StudyChat(
+          id: _chatId,
+          title: _title,
+          updatedAt: DateTime.now(),
+          messages: List<ChatMessage>.unmodifiable(_messages),
+        ),
+      );
+    } catch (error) {
+      if (mounted) {
+        ScaffoldMessenger.of(context).showSnackBar(
+          SnackBar(content: Text('ĞĞµ ÑƒĞ´Ğ°Ğ»Ğ¾ÑÑŒ ÑĞ¾Ñ…Ñ€Ğ°Ğ½Ğ¸Ñ‚ÑŒ Ñ‡Ğ°Ñ‚: $error')),
+        );
+      }
+    }
+  }
+
+  @override
+  void dispose() {
+    _hintTimer?.cancel();
+    if (_pendingImagePath != null) {
+      unawaited(ChatStorageService.instance.deleteImage(_pendingImagePath));
+    }
+    _inputController.dispose();
+    _scrollController.dispose();
+    _introController.dispose();
+    unawaited(LocalAiService.instance.unload());
+    super.dispose();
+  }
+
+  Future<void> _sendMessage() async {
+    final text = _inputController.text.trim();
+    final imagePath = _pendingImagePath;
+    if ((text.isEmpty && imagePath == null) || _isGenerating || _loadingChat)
+      return;
+
+    final library = ModelLibraryService.instance;
+    final selectedId = await library.selectedModelId();
+    final model = StudyModel.byId(selectedId);
+    if (!mounted) return;
+
+    if (model == null || !await library.isDownloaded(model)) {
+      if (!mounted) return;
+      final openSettings = await showDialog<bool>(
+        context: context,
+        builder: (dialogContext) => AlertDialog(
+          backgroundColor: AppColors.panel,
+          title: const Text(
+            'ĞœĞ¾Ğ´ĞµĞ»ÑŒ Ğ½Ğµ Ğ²Ñ‹Ğ±Ñ€Ğ°Ğ½Ğ°',
+            style: TextStyle(color: AppColors.text),
+          ),
+          content: const Text(
+            'ĞÑ‚ĞºÑ€Ğ¾Ğ¹ Ğ¼ĞµĞ½ĞµĞ´Ğ¶ĞµÑ€ Ğ¼Ğ¾Ğ´ĞµĞ»ĞµĞ¹ Ğ² Ğ½Ğ°ÑÑ‚Ñ€Ğ¾Ğ¹ĞºĞ°Ñ…, ÑĞºĞ°Ñ‡Ğ°Ğ¹ GGUF Ğ¸ Ğ²Ñ‹Ğ±ĞµÑ€Ğ¸ ĞµÑ‘ Ğ´Ğ»Ñ Ğ·Ğ°Ğ¿Ñ€Ğ¾ÑĞ¾Ğ². ĞŸĞ¾ÑĞ»Ğµ ÑÑ‚Ğ¾Ğ³Ğ¾ Ğ¼Ğ¾Ğ´ĞµĞ»ÑŒ Ğ±ÑƒĞ´ĞµÑ‚ Ñ€Ğ°Ğ±Ğ¾Ñ‚Ğ°Ñ‚ÑŒ Ğ¾Ñ„Ğ»Ğ°Ğ¹Ğ½.',
+            style: TextStyle(color: AppColors.text, height: 1.4),
+          ),
+          actions: [
+            TextButton(
+              onPressed: () => Navigator.pop(dialogContext, false),
+              child: const Text('ĞŸĞ¾Ğ·Ğ¶Ğµ'),
+            ),
+            FilledButton(
+              onPressed: () => Navigator.pop(dialogContext, true),
+              child: const Text('ĞÑ‚ĞºÑ€Ñ‹Ñ‚ÑŒ Ğ¼Ğ¾Ğ´ĞµĞ»Ğ¸'),
+            ),
+          ],
+        ),
+      );
+      if (openSettings == true && mounted) {
+        await Navigator.of(
+          context,
+        ).push(MaterialPageRoute<void>(builder: (_) => const SettingsScreen()));
+      }
+      return;
+    }
+
+    String? ocrText;
+    if (imagePath != null) {
+      setState(() {
+        _isGenerating = true;
+        _generationStatus = 'Ğ Ğ°ÑĞ¿Ğ¾Ğ·Ğ½Ğ°Ñ Ñ‚ĞµĞºÑÑ‚ Ğ½Ğ° Ñ„Ğ¾Ñ‚Ğ¾â€¦';
+      });
+      try {
+        ocrText = await PhotoTextRecognition.recognize(imagePath);
+      } catch (error) {
+        if (!mounted) return;
+        setState(() => _isGenerating = false);
+        ScaffoldMessenger.of(context).showSnackBar(
+          SnackBar(content: Text('ĞĞµ ÑƒĞ´Ğ°Ğ»Ğ¾ÑÑŒ Ğ¿Ñ€Ğ¾Ñ‡Ğ¸Ñ‚Ğ°Ñ‚ÑŒ Ñ„Ğ¾Ñ‚Ğ¾: $error')),
+        );
+        return;
+      }
+      if (!mounted) return;
+    }
+
+    final userMessage = ChatMessage(
+      text: text,
+      isUser: true,
+      imagePath: imagePath,
+      ocrText: ocrText,
+      usedPhotoOcr: imagePath != null,
+    );
+    setState(() {
+      _messages.add(userMessage);
+      _pendingImagePath = null;
+      _isGenerating = true;
+      _generationStatus = 'Ğ—Ğ°Ğ³Ñ€ÑƒĞ·ĞºĞ° Ğ¼Ğ¾Ğ´ĞµĞ»Ğ¸ Ğ² Ğ¿Ğ°Ğ¼ÑÑ‚ÑŒâ€¦';
+      _title = _titleForMessages();
+    });
+    _inputController.clear();
+    _startHintCycle();
+    _scrollToBottom();
+    await _persistChat();
+
+    if (imagePath != null && (ocrText == null || ocrText.trim().isEmpty)) {
+      setState(() {
+        _messages.add(
+          const ChatMessage(
+            text: 'ĞĞµ ÑƒĞ´Ğ°Ğ»Ğ¾ÑÑŒ Ñ€Ğ°ÑĞ¿Ğ¾Ğ·Ğ½Ğ°Ñ‚ÑŒ Ñ‚ĞµĞºÑÑ‚ Ğ½Ğ° Ñ„Ğ¾Ñ‚Ğ¾. ĞŸĞ¾Ğ¿Ñ€Ğ¾Ğ±ÑƒĞ¹ Ğ·Ğ°Ğ³Ñ€ÑƒĞ·Ğ¸Ñ‚ÑŒ ÑĞ½Ğ¸Ğ¼Ğ¾Ğº Ñ‡Ñ‘Ñ‚Ñ‡Ğµ Ğ¸ Ğ±ĞµĞ· Ğ±Ğ»Ğ¸ĞºĞ¾Ğ².',
+            isUser: false,
+            usedPhotoOcr: true,
+          ),
+        );
+        _isGenerating = false;
+      });
+      await _persistChat();
+      _scrollToBottom();
+      return;
+    }
+
+    final requestHistory = List<ChatMessage>.from(_messages);
+    final keepFrom = requestHistory.length > 10
+        ? requestHistory.length - 10
+        : 0;
+    final trimmedHistory = requestHistory.skip(keepFrom).toList();
+    setState(() {
+      _messages.add(
+        ChatMessage(
+          text: '',
+          isUser: false,
+          modelName: model.name,
+          modelQuant: model.quant,
+          contextSize: model.contextSize,
+          thinkingMode: _thinkingMode,
+          usedPhotoOcr: userMessage.usedPhotoOcr,
+        ),
+      );
+      _generationStatus = _thinkingMode ? 'Ğ Ğ°Ğ·Ğ¼Ñ‹ÑˆĞ»ÑÑâ€¦' : 'Ğ“ĞµĞ½ĞµÑ€Ğ¸Ñ€ÑƒÑâ€¦';
+    });
+
+    final answer = StringBuffer();
+    final stopwatch = Stopwatch()..start();
+    LlamaGenerationUsage? usage;
+    try {
+      await for (final delta in LocalAiService.instance.generate(
+        history: trimmedHistory,
+        model: model,
+        thinking: _thinkingMode,
+        onUsage: (value) => usage = value,
+      )) {
+        answer.write(delta);
+        if (!mounted) return;
+        setState(() {
+          _messages[_messages.length - 1] = _messages.last.copyWith(
+            text: answer.toString(),
+          );
+          _generationStatus = _thinkingMode ? 'Ğ Ğ°Ğ·Ğ¼Ñ‹ÑˆĞ»ÑÑâ€¦' : 'Ğ“ĞµĞ½ĞµÑ€Ğ¸Ñ€ÑƒÑâ€¦';
+        });
+        _scrollToBottom();
+      }
+
+      if (!mounted) return;
+      final finalText = answer.toString().trim();
+      stopwatch.stop();
+      final duration = usage?.duration ?? stopwatch.elapsed;
+      final outputTokens = usage?.completionTokens;
+      setState(() {
+        _messages[_messages.length - 1] = _messages.last.copyWith(
+          text: finalText.isEmpty
+              ? 'ĞœĞ¾Ğ´ĞµĞ»ÑŒ Ğ½Ğµ Ğ²Ñ‹Ğ´Ğ°Ğ»Ğ° Ñ‚ĞµĞºÑÑ‚. ĞŸĞ¾Ğ¿Ñ€Ğ¾Ğ±ÑƒĞ¹ ĞµÑ‰Ñ‘ Ñ€Ğ°Ğ·.'
+              : finalText,
+          promptTokens: usage?.promptTokens,
+          completionTokens: outputTokens,
+          generationTimeMs: duration.inMilliseconds,
+          timeToFirstTokenMs: usage?.timeToFirstToken?.inMilliseconds,
+          tokensPerSecond: outputTokens != null && duration > Duration.zero
+              ? outputTokens *
+                    Duration.millisecondsPerSecond /
+                    duration.inMilliseconds
+              : null,
+        );
+        _isGenerating = false;
+      });
+      await _persistChat();
+      _scrollToBottom();
+    } catch (error) {
+      if (!mounted) return;
+      stopwatch.stop();
+      setState(() {
+        _messages[_messages.length - 1] = _messages.last.copyWith(
+          text: 'ĞĞµ ÑƒĞ´Ğ°Ğ»Ğ¾ÑÑŒ Ğ²Ñ‹Ğ¿Ğ¾Ğ»Ğ½Ğ¸Ñ‚ÑŒ Ğ·Ğ°Ğ¿Ñ€Ğ¾Ñ.\n$error',
+          generationTimeMs: stopwatch.elapsedMilliseconds,
+        );
+        _isGenerating = false;
+      });
+      await _persistChat();
+      _scrollToBottom();
+    }
+  }
+
+  void _scrollToBottom() {
+    WidgetsBinding.instance.addPostFrameCallback((_) {
+      if (!_scrollController.hasClients) return;
+      _scrollController.animateTo(
+        _scrollController.position.maxScrollExtent,
+        duration: const Duration(milliseconds: 300),
+        curve: Curves.easeOut,
+      );
+    });
+  }
+
+  void _showAttachments() {
+    showModalBottomSheet<void>(
+      context: context,
+      backgroundColor: Colors.transparent,
+      barrierColor: Colors.black54,
+      builder: (sheetContext) => Padding(
+        padding: const EdgeInsets.fromLTRB(10, 0, 10, 12),
+        child: ClipRRect(
+          borderRadius: BorderRadius.circular(9),
+          child: BackdropFilter(
+            // Deliberately subtle, neutral blur: only behind the attachment sheet.
+            filter: ImageFilter.blur(sigmaX: 5, sigmaY: 5),
+            child: Container(
+              padding: const EdgeInsets.fromLTRB(16, 16, 16, 8),
+              decoration: BoxDecoration(
+                color: const Color(0xF02A2A2A),
+                border: Border.all(color: Colors.white12),
+                borderRadius: BorderRadius.circular(9),
+              ),
+              child: Column(
+                mainAxisSize: MainAxisSize.min,
+                crossAxisAlignment: CrossAxisAlignment.start,
+                children: [
+                  const Text(
+                    'Ğ”Ğ¾Ğ±Ğ°Ğ²Ğ¸Ñ‚ÑŒ Ğ²Ğ»Ğ¾Ğ¶ĞµĞ½Ğ¸Ğµ',
+                    style: TextStyle(fontSize: 18, color: AppColors.text),
+                  ),
+                  const SizedBox(height: 8),
+                  _AttachmentOption(
+                    icon: Icons.photo_camera_outlined,
+                    title: 'ĞšĞ°Ğ¼ĞµÑ€Ğ°',
+                    onTap: () => _pickImage(ImageSource.camera, sheetContext),
+                  ),
+                  _AttachmentOption(
+                    icon: Icons.photo_library_outlined,
+                    title: 'Ğ“Ğ°Ğ»ĞµÑ€ĞµÑ',
+                    onTap: () => _pickImage(ImageSource.gallery, sheetContext),
+                  ),
+                ],
+              ),
+            ),
+          ),
+        ),
+      ),
+    );
+  }
+
+  Future<void> _pickImage(ImageSource source, BuildContext sheetContext) async {
+    Navigator.of(sheetContext).pop();
+    try {
+      final image = await _imagePicker.pickImage(
+        source: source,
+        maxWidth: 1800,
+        maxHeight: 1800,
+        imageQuality: 78,
+      );
+      if (image == null) return;
+      final storedPath = await ChatStorageService.instance.saveImage(
+        image.path,
+      );
+      if (!mounted) {
+        await ChatStorageService.instance.deleteImage(storedPath);
+        return;
+      }
+      final previous = _pendingImagePath;
+      setState(() => _pendingImagePath = storedPath);
+      if (previous != null) {
+        await ChatStorageService.instance.deleteImage(previous);
+      }
+    } catch (error) {
+      if (!mounted) return;
+      ScaffoldMessenger.of(context).showSnackBar(
+        SnackBar(content: Text('ĞĞµ ÑƒĞ´Ğ°Ğ»Ğ¾ÑÑŒ Ğ´Ğ¾Ğ±Ğ°Ğ²Ğ¸Ñ‚ÑŒ Ñ„Ğ¾Ñ‚Ğ¾: $error')),
+      );
+    }
+  }
+
+  void _toggleThinking() => setState(() => _thinkingMode = !_thinkingMode);
+
+  Future<void> _showAnswerActions(ChatMessage message) async {
+    await showModalBottomSheet<void>(
+      context: context,
+      backgroundColor: AppColors.panel,
+      builder: (sheetContext) => SafeArea(
+        child: Padding(
+          padding: const EdgeInsets.symmetric(vertical: 8),
+          child: Column(
+            mainAxisSize: MainAxisSize.min,
+            children: [
+              ListTile(
+                leading: const Icon(Icons.copy_rounded, color: AppColors.text),
+                title: const Text(
+                  'Ğ¡ĞºĞ¾Ğ¿Ğ¸Ñ€Ğ¾Ğ²Ğ°Ñ‚ÑŒ',
+                  style: TextStyle(color: AppColors.text),
+                ),
+                onTap: () async {
+                  await Clipboard.setData(ClipboardData(text: message.text));
+                  if (sheetContext.mounted) Navigator.pop(sheetContext);
+                  if (mounted) {
+                    ScaffoldMessenger.of(context).showSnackBar(
+                      const SnackBar(content: Text('ĞÑ‚Ğ²ĞµÑ‚ ÑĞºĞ¾Ğ¿Ğ¸Ñ€Ğ¾Ğ²Ğ°Ğ½')),
+                    );
+                  }
+                },
+              ),
+              ListTile(
+                leading: const Icon(
+                  Icons.info_outline_rounded,
+                  color: AppColors.text,
+                ),
+                title: const Text(
+                  'Ğ˜Ğ½Ñ„Ğ¾Ñ€Ğ¼Ğ°Ñ†Ğ¸Ñ',
+                  style: TextStyle(color: AppColors.text),
+                ),
+                onTap: () {
+                  Navigator.pop(sheetContext);
+                  _showAnswerInfo(message);
+                },
+              ),
+            ],
+          ),
+        ),
+      ),
+    );
+  }
+
+  Future<void> _showAnswerInfo(ChatMessage message) async {
+    await showModalBottomSheet<void>(
+      context: context,
+      backgroundColor: AppColors.panel,
+      isScrollControlled: true,
+      builder: (sheetContext) => SafeArea(
+        child: Padding(
+          padding: const EdgeInsets.fromLTRB(20, 10, 20, 22),
+          child: Column(
+            mainAxisSize: MainAxisSize.min,
+            crossAxisAlignment: CrossAxisAlignment.start,
+            children: [
+              Center(
+                child: Container(
+                  width: 35,
+                  height: 4,
+                  margin: const EdgeInsets.only(bottom: 16),
+                  decoration: BoxDecoration(
+                    color: Colors.white24,
+                    borderRadius: BorderRadius.circular(4),
+                  ),
+                ),
+              ),
+              const Text(
+                'Ğ˜Ğ½Ñ„Ğ¾Ñ€Ğ¼Ğ°Ñ†Ğ¸Ñ Ğ¾Ğ± Ğ¾Ñ‚Ğ²ĞµÑ‚Ğµ',
+                style: TextStyle(color: AppColors.text, fontSize: 20),
+              ),
+              const SizedBox(height: 14),
+              _StatRow(
+                label: 'ĞœĞ¾Ğ´ĞµĞ»ÑŒ',
+                value: message.modelName ?? 'StudyFlow',
+              ),
+              if (message.modelQuant != null)
+                _StatRow(label: 'ĞšĞ²Ğ°Ğ½Ñ‚Ğ¸Ğ·Ğ°Ñ†Ğ¸Ñ', value: message.modelQuant!),
+              if (message.contextSize != null)
+                _StatRow(
+                  label: 'ĞšĞ¾Ğ½Ñ‚ĞµĞºÑÑ‚',
+                  value: '${message.contextSize} Ñ‚Ğ¾ĞºĞµĞ½Ğ¾Ğ²',
+                ),
+              _StatRow(label: 'Ğ’Ñ‹Ñ‡Ğ¸ÑĞ»ĞµĞ½Ğ¸Ñ', value: 'ĞĞ° ÑƒÑÑ‚Ñ€Ğ¾Ğ¹ÑÑ‚Ğ²Ğµ'),
+              _StatRow(
+                label: 'Ğ¢Ğ¾ĞºĞµĞ½Ñ‹ Ğ·Ğ°Ğ¿Ñ€Ğ¾ÑĞ°',
+                value: _formatCount(message.promptTokens),
+              ),
+              _StatRow(
+                label: 'Ğ¢Ğ¾ĞºĞµĞ½Ñ‹ Ğ¾Ñ‚Ğ²ĞµÑ‚Ğ°',
+                value: _formatCount(message.completionTokens),
+              ),
+              _StatRow(
+                label: 'Ğ’ÑĞµĞ³Ğ¾ Ñ‚Ğ¾ĞºĞµĞ½Ğ¾Ğ²',
+                value:
+                    message.promptTokens == null ||
+                        message.completionTokens == null
+                    ? 'â€”'
+                    : '${message.promptTokens! + message.completionTokens!}',
+              ),
+              _StatRow(
+                label: 'Ğ’Ñ€ĞµĞ¼Ñ Ğ³ĞµĞ½ĞµÑ€Ğ°Ñ†Ğ¸Ğ¸',
+                value: _formatDuration(message.generationTimeMs),
+              ),
+              _StatRow(
+                label: 'Ğ”Ğ¾ Ğ¿ĞµÑ€Ğ²Ğ¾Ğ³Ğ¾ Ñ‚Ğ¾ĞºĞµĞ½Ğ°',
+                value: _formatDuration(message.timeToFirstTokenMs),
+              ),
+              _StatRow(
+                label: 'Ğ¡ĞºĞ¾Ñ€Ğ¾ÑÑ‚ÑŒ',
+                value: message.tokensPerSecond == null
+                    ? 'â€”'
+                    : '${message.tokensPerSecond!.toStringAsFixed(1)} Ñ‚Ğ¾Ğº./Ñ',
+              ),
+              _StatRow(
+                label: 'Ğ ĞµĞ¶Ğ¸Ğ¼',
+                value: message.thinkingMode ? 'Ğ Ğ°Ğ·Ğ¼Ñ‹ÑˆĞ»ĞµĞ½Ğ¸Ğµ' : 'Ğ‘Ñ‹ÑÑ‚Ñ€Ñ‹Ğ¹',
+              ),
+              if (message.usedPhotoOcr)
+                const _StatRow(
+                  label: 'Ğ Ğ°ÑĞ¿Ğ¾Ğ·Ğ½Ğ°Ğ²Ğ°Ğ½Ğ¸Ğµ Ñ„Ğ¾Ñ‚Ğ¾',
+                  value: 'Apple Vision Â· Ğ¾Ñ„Ğ»Ğ°Ğ¹Ğ½',
+                ),
+            ],
+          ),
+        ),
+      ),
+    );
+  }
+
+  String _formatCount(int? count) => count == null ? 'â€”' : '$count';
+
+  String _formatDuration(int? milliseconds) {
+    if (milliseconds == null) return 'â€”';
+    if (milliseconds < 1000) return '$milliseconds Ğ¼Ñ';
+    return '${(milliseconds / 1000).toStringAsFixed(1)} Ñ';
+  }
+
+  void _handlePointerMove(PointerMoveEvent event) {
+    final start = _pointerDownPosition;
+    if (start == null || MediaQuery.viewInsetsOf(context).bottom == 0) return;
+    if (event.position.dy - start.dy > 36) {
+      FocusManager.instance.primaryFocus?.unfocus();
+      _pointerDownPosition = null;
+    }
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    final isEmpty = _messages.isEmpty;
+    return Listener(
+      onPointerDown: (event) => _pointerDownPosition = event.position,
+      onPointerMove: _handlePointerMove,
+      onPointerUp: (_) => _pointerDownPosition = null,
+      onPointerCancel: (_) => _pointerDownPosition = null,
+      child: Scaffold(
+        backgroundColor: AppColors.background,
+        body: SafeArea(
+          child: Center(
+            child: ConstrainedBox(
+              constraints: const BoxConstraints(maxWidth: 620),
+              child: Column(
+                children: [
+                  Padding(
+                    padding: const EdgeInsets.fromLTRB(12, 9, 15, 11),
+                    child: Row(
+                      children: [
+                        _SquareIconButton(
+                          icon: Icons.arrow_back_rounded,
+                          tooltip: 'ĞĞ°Ğ·Ğ°Ğ´',
+                          onTap: () => Navigator.of(context).pop(),
+                        ),
+                        const SizedBox(width: 11),
+                        Expanded(
+                          child: AnimatedSwitcher(
+                            duration: const Duration(milliseconds: 260),
+                            child: Text(
+                              _title,
+                              key: ValueKey(_title),
+                              maxLines: 1,
+                              overflow: TextOverflow.ellipsis,
+                              style: const TextStyle(
+                                color: AppColors.text,
+                                fontSize: 23,
+                                fontWeight: FontWeight.w400,
+                              ),
+                            ),
+                          ),
+                        ),
+                        _SquareIconButton(
+                          icon: Icons.more_horiz_rounded,
+                          tooltip: 'Ğ”ĞµĞ¹ÑÑ‚Ğ²Ğ¸Ñ',
+                          color: AppColors.panel,
+                          onTap: () => ScaffoldMessenger.of(context)
+                              .showSnackBar(
+                                const SnackBar(
+                                  content: Text(
+                                    'Ğ”Ğ¾Ğ¿Ğ¾Ğ»Ğ½Ğ¸Ñ‚ĞµĞ»ÑŒĞ½Ñ‹Ğµ Ğ´ĞµĞ¹ÑÑ‚Ğ²Ğ¸Ñ Ğ¿Ğ¾ÑĞ²ÑÑ‚ÑÑ Ğ¿Ğ¾Ğ·Ğ¶Ğµ',
+                                  ),
+                                ),
+                              ),
+                        ),
+                      ],
+                    ),
+                  ),
+                  Expanded(
+                    child: _loadingChat
+                        ? const Center(
+                            child: CircularProgressIndicator(
+                              color: AppColors.muted,
+                            ),
+                          )
+                        : isEmpty
+                        ? _NewChatIntro(controller: _introController)
+                        : ListView.builder(
+                            controller: _scrollController,
+                            padding: const EdgeInsets.fromLTRB(14, 12, 14, 18),
+                            itemCount:
+                                _messages.length +
+                                (_isGenerating &&
+                                        (_messages.isEmpty ||
+                                            _messages.last.isUser)
+                                    ? 1
+                                    : 0),
+                            itemBuilder: (context, index) {
+                              if (index == _messages.length) {
+                                return _TypingIndicator(
+                                  label: _generationStatus,
+                                );
+                              }
+                              final message = _messages[index];
+                              if (_isGenerating &&
+                                  index == _messages.length - 1 &&
+                                  !message.isUser &&
+                                  message.text.isEmpty) {
+                                return _TypingIndicator(
+                                  label: _generationStatus,
+                                );
+                              }
+                              return _MessageBubble(
+                                message: message,
+                                onLongPress:
+                                    message.isUser || message.text.isEmpty
+                                    ? null
+                                    : () => _showAnswerActions(message),
+                              );
+                            },
+                          ),
+                  ),
+                  _Composer(
+                    controller: _inputController,
+                    thinkingMode: _thinkingMode,
+                    isGenerating: _isGenerating,
+                    hintText: _composerHint,
+                    pendingImagePath: _pendingImagePath,
+                    onToggleThinking: _toggleThinking,
+                    onAttach: _showAttachments,
+                    onRemoveImage: () async {
+                      final path = _pendingImagePath;
+                      setState(() => _pendingImagePath = null);
+                      await ChatStorageService.instance.deleteImage(path);
+                    },
+                    onSend: _sendMessage,
+                  ),
+                ],
+              ),
+            ),
+          ),
+        ),
+      ),
+    );
+  }
+}
+
+class _NewChatIntro extends StatelessWidget {
+  const _NewChatIntro({required this.controller});
+
+  final AnimationController controller;
+
+  @override
+  Widget build(BuildContext context) {
+    final fade = CurvedAnimation(
+      parent: controller,
+      curve: Curves.easeOutCubic,
+    );
+    final slide = Tween<Offset>(
+      begin: const Offset(0, 0.045),
+      end: Offset.zero,
+    ).animate(CurvedAnimation(parent: controller, curve: Curves.easeOutCubic));
+
+    return Center(
+      child: FadeTransition(
+        opacity: fade,
+        child: SlideTransition(
+          position: slide,
+          child: Padding(
+            padding: const EdgeInsets.symmetric(horizontal: 22),
+            child: Column(
+              mainAxisSize: MainAxisSize.min,
+              children: [
+                const AnimatedChevronMark(size: 112),
+                const SizedBox(height: 14),
+                const Text(
+                  'Ğ§Ñ‚Ğ¾\nÑ€Ğ°Ğ·Ğ±ĞµÑ€Ñ‘Ğ¼?',
+                  textAlign: TextAlign.left,
+                  style: TextStyle(
+                    color: AppColors.text,
+                    fontSize: 37,
+                    height: 1.12,
+                    fontWeight: FontWeight.w400,
+                    letterSpacing: -1,
+                  ),
+                ),
+              ],
+            ),
+          ),
+        ),
+      ),
+    );
+  }
+}
+
+class AnimatedChevronMark extends StatefulWidget {
+  const AnimatedChevronMark({super.key, this.size = 82});
+
+  final double size;
+
+  @override
+  State<AnimatedChevronMark> createState() => _AnimatedChevronMarkState();
+}
+
+class _AnimatedChevronMarkState extends State<AnimatedChevronMark>
+    with SingleTickerProviderStateMixin {
+  late final AnimationController _controller;
+
+  @override
+  void initState() {
+    super.initState();
+    _controller = AnimationController(
+      vsync: this,
+      duration: const Duration(milliseconds: 1450),
+    )..repeat(reverse: true);
+  }
+
+  @override
+  void dispose() {
+    _controller.dispose();
+    super.dispose();
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    return AnimatedBuilder(
+      animation: _controller,
+      builder: (context, child) {
+        final t = Curves.easeInOut.transform(_controller.value);
+        return Transform.translate(
+          offset: Offset(3.5 * t, 0),
+          child: Opacity(
+            opacity: 0.82 + (0.18 * t),
+            child: ShaderMask(
+              shaderCallback: (bounds) => const LinearGradient(
+                begin: Alignment.topCenter,
+                end: Alignment.bottomCenter,
+                colors: [
+                  Color(0xFFE0E0E0),
+                  Color(0xFF777777),
+                  Color(0xFFBDBDBD),
+                ],
+              ).createShader(bounds),
+              child: Text(
+                'â€ºâ€º',
+                style: TextStyle(
+                  color: Colors.white,
+                  fontSize: widget.size,
+                  height: 0.88,
+                  fontWeight: FontWeight.w300,
+                  letterSpacing: -widget.size * 0.17,
+                ),
+              ),
+            ),
+          ),
+        );
+      },
+    );
+  }
+}
+
+class _Composer extends StatelessWidget {
+  const _Composer({
+    required this.controller,
+    required this.thinkingMode,
+    required this.isGenerating,
+    required this.hintText,
+    required this.pendingImagePath,
+    required this.onToggleThinking,
+    required this.onAttach,
+    required this.onRemoveImage,
+    required this.onSend,
+  });
+
+  final TextEditingController controller;
+  final bool thinkingMode;
+  final bool isGenerating;
+  final String hintText;
+  final String? pendingImagePath;
+  final VoidCallback onToggleThinking;
+  final VoidCallback onAttach;
+  final VoidCallback onRemoveImage;
+  final VoidCallback onSend;
+
+  @override
+  Widget build(BuildContext context) {
+    return ClipRRect(
+      borderRadius: BorderRadius.zero,
+      child: BackdropFilter(
+        // A little neutral blur behind the bottom controls, not a full-screen glass effect.
+        filter: ImageFilter.blur(sigmaX: 4, sigmaY: 4),
+        child: Container(
+          padding: const EdgeInsets.fromLTRB(12, 9, 12, 12),
+          decoration: BoxDecoration(
+            color: const Color(0xD91F1F1F),
+            border: Border(
+              top: BorderSide(color: Colors.white.withValues(alpha: 0.07)),
+            ),
+          ),
+          child: Column(
+            mainAxisSize: MainAxisSize.min,
+            children: [
+              if (pendingImagePath != null)
+                Padding(
+                  padding: const EdgeInsets.only(bottom: 9),
+                  child: Row(
+                    children: [
+                      ClipRRect(
+                        borderRadius: BorderRadius.circular(5),
+                        child: Image.file(
+                          File(pendingImagePath!),
+                          width: 58,
+                          height: 58,
+                          fit: BoxFit.cover,
+                          errorBuilder: (_, __, ___) => const SizedBox(
+                            width: 58,
+                            height: 58,
+                            child: Icon(
+                              Icons.broken_image_outlined,
+                              color: AppColors.muted,
+                            ),
+                          ),
+                        ),
+                      ),
+                      const SizedBox(width: 10),
+                      const Expanded(
+                        child: Text(
+                          'Ğ¤Ğ¾Ñ‚Ğ¾ Ğ±ÑƒĞ´ĞµÑ‚ Ğ¿Ñ€Ğ¾Ñ‡Ğ¸Ñ‚Ğ°Ğ½Ğ¾ Ğ½Ğ° ÑƒÑÑ‚Ñ€Ğ¾Ğ¹ÑÑ‚Ğ²Ğµ',
+                          style: TextStyle(
+                            color: AppColors.muted,
+                            fontSize: 12,
+                          ),
+                        ),
+                      ),
+                      IconButton(
+                        tooltip: 'Ğ£Ğ±Ñ€Ğ°Ñ‚ÑŒ Ñ„Ğ¾Ñ‚Ğ¾',
+                        onPressed: onRemoveImage,
+                        icon: const Icon(
+                          Icons.close_rounded,
+                          color: AppColors.muted,
+                        ),
+                      ),
+                    ],
+                  ),
+                ),
+              Row(
+                children: [
+                  _SquareIconButton(
+                    icon: Icons.add_rounded,
+                    tooltip: 'Ğ’Ğ»Ğ¾Ğ¶ĞµĞ½Ğ¸Ñ',
+                    onTap: onAttach,
+                    size: 43,
+                  ),
+                  const SizedBox(width: 9),
+                  Expanded(
+                    child: Align(
+                      alignment: Alignment.centerLeft,
+                      child: _ThinkingButton(
+                        selected: thinkingMode,
+                        onTap: onToggleThinking,
+                      ),
+                    ),
+                  ),
+                  const SizedBox(width: 9),
+                  _SquareIconButton(
+                    icon: isGenerating
+                        ? Icons.hourglass_top_rounded
+                        : Icons.arrow_forward_rounded,
+                    tooltip: 'ĞÑ‚Ğ¿Ñ€Ğ°Ğ²Ğ¸Ñ‚ÑŒ',
+                    onTap: isGenerating ? () {} : onSend,
+                    size: 43,
+                    color: AppColors.action,
+                  ),
+                ],
+              ),
+              const SizedBox(height: 9),
+              ClipRRect(
+                borderRadius: BorderRadius.circular(4),
+                child: Container(
+                  decoration: BoxDecoration(
+                    color: AppColors.panelDark,
+                    border: Border.all(color: AppColors.border, width: 1),
+                  ),
+                  child: TextField(
+                    controller: controller,
+                    minLines: 1,
+                    maxLines: 4,
+                    textInputAction: TextInputAction.newline,
+                    style: const TextStyle(
+                      color: AppColors.text,
+                      fontSize: 16,
+                      height: 1.35,
+                    ),
+                    decoration: InputDecoration(
+                      hintText: hintText,
+                      hintStyle: TextStyle(
+                        color: Color(0xFFA0A0A0),
+                        fontSize: 16,
+                      ),
+                      contentPadding: EdgeInsets.symmetric(
+                        horizontal: 14,
+                        vertical: 15,
+                      ),
+                      border: InputBorder.none,
+                    ),
+                    onTapOutside: (_) =>
+                        FocusManager.instance.primaryFocus?.unfocus(),
+                    onSubmitted: (_) => onSend(),
+                  ),
+                ),
+              ),
+            ],
+          ),
+        ),
+      ),
+    );
+  }
+}
+
+class _ThinkingButton extends StatelessWidget {
+  const _ThinkingButton({required this.selected, required this.onTap});
+
+  final bool selected;
+  final VoidCallback onTap;
+
+  @override
+  Widget build(BuildContext context) {
+    return Material(
+      color: selected ? AppColors.thinking : AppColors.panel,
+      borderRadius: BorderRadius.circular(4),
+      child: InkWell(
+        onTap: onTap,
+        borderRadius: BorderRadius.circular(4),
+        child: AnimatedContainer(
+          duration: const Duration(milliseconds: 180),
+          padding: const EdgeInsets.symmetric(horizontal: 11, vertical: 10),
+          decoration: BoxDecoration(
+            borderRadius: BorderRadius.circular(4),
+            border: Border.all(
+              color: selected ? const Color(0xFF6868BD) : Colors.white12,
+            ),
+          ),
+          child: Row(
+            mainAxisSize: MainAxisSize.min,
+            children: [
+              Icon(
+                selected ? Icons.psychology_alt_rounded : Icons.bolt_rounded,
+                size: 17,
+                color: AppColors.text,
+              ),
+              const SizedBox(width: 6),
+              Text(
+                selected ? 'Ğ Ğ°Ğ·Ğ¼Ñ‹ÑˆĞ»ĞµĞ½Ğ¸Ğµ' : 'Ğ‘Ñ‹ÑÑ‚Ñ€Ñ‹Ğ¹ Ñ€ĞµĞ¶Ğ¸Ğ¼',
+                style: const TextStyle(color: AppColors.text, fontSize: 12),
+              ),
+            ],
+          ),
+        ),
+      ),
+    );
+  }
+}
+
+class _MessageBubble extends StatelessWidget {
+  const _MessageBubble({required this.message, this.onLongPress});
+
+  final ChatMessage message;
+  final VoidCallback? onLongPress;
+
+  @override
+  Widget build(BuildContext context) {
+    final color = message.isUser ? const Color(0xFF343E5B) : AppColors.panel;
+    return TweenAnimationBuilder<double>(
+      tween: Tween<double>(begin: 0, end: 1),
+      duration: const Duration(milliseconds: 320),
+      curve: Curves.easeOutCubic,
+      builder: (context, value, child) => Opacity(
+        opacity: value,
+        child: Transform.translate(
+          offset: Offset(0, 8 * (1 - value)),
+          child: child,
+        ),
+      ),
+      child: Align(
+        alignment: message.isUser
+            ? Alignment.centerRight
+            : Alignment.centerLeft,
+        child: GestureDetector(
+          onLongPress: onLongPress,
+          child: Container(
+            constraints: BoxConstraints(
+              maxWidth: MediaQuery.of(context).size.width * 0.88,
+            ),
+            margin: const EdgeInsets.only(bottom: 11),
+            padding: const EdgeInsets.symmetric(horizontal: 14, vertical: 11),
+            decoration: BoxDecoration(
+              color: color,
+              borderRadius: BorderRadius.circular(5),
+              border: Border.all(color: Colors.white.withValues(alpha: 0.08)),
+            ),
+            child: Column(
+              crossAxisAlignment: CrossAxisAlignment.start,
+              children: [
+                if (message.imagePath != null) ...[
+                  ClipRRect(
+                    borderRadius: BorderRadius.circular(4),
+                    child: Image.file(
+                      File(message.imagePath!),
+                      width: 250,
+                      height: 220,
+                      fit: BoxFit.cover,
+                      errorBuilder: (_, __, ___) => const SizedBox(
+                        width: 250,
+                        height: 100,
+                        child: Center(
+                          child: Icon(
+                            Icons.broken_image_outlined,
+                            color: AppColors.muted,
+                          ),
+                        ),
+                      ),
+                    ),
+                  ),
+                  if (message.text.isNotEmpty) const SizedBox(height: 8),
+                ],
+                if (message.text.isNotEmpty)
+                  MarkdownLatex(
+                    data: message.text.replaceAllMapped(
+                      RegExp(r'==([^=\n]+)=='),
+                      (match) => '**${match[1]}**',
+                    ),
+                    theme: _studyMarkdownTheme,
+                    selectable: true,
+                    padding: EdgeInsets.zero,
+                  ),
+              ],
+            ),
+          ),
+        ),
+      ),
+    );
+  }
+}
+
+class _StatRow extends StatelessWidget {
+  const _StatRow({required this.label, required this.value});
+
+  final String label;
+  final String value;
+
+  @override
+  Widget build(BuildContext context) => Padding(
+    padding: const EdgeInsets.symmetric(vertical: 6),
+    child: Row(
+      children: [
+        Expanded(
+          child: Text(
+            label,
+            style: const TextStyle(color: AppColors.muted, fontSize: 13),
+          ),
+        ),
+        const SizedBox(width: 14),
+        Flexible(
+          child: Text(
+            value,
+            textAlign: TextAlign.right,
+            style: const TextStyle(color: AppColors.text, fontSize: 13),
+          ),
+        ),
+      ],
+    ),
+  );
+}
+
+class _TypingIndicator extends StatefulWidget {
+  const _TypingIndicator({this.label = 'Ğ“ĞµĞ½ĞµÑ€Ğ¸Ñ€ÑƒÑâ€¦'});
+
+  final String label;
+
+  @override
+  State<_TypingIndicator> createState() => _TypingIndicatorState();
+}
+
+class _TypingIndicatorState extends State<_TypingIndicator>
+    with SingleTickerProviderStateMixin {
+  late final AnimationController _controller;
+
+  @override
+  void initState() {
+    super.initState();
+    _controller = AnimationController(
+      vsync: this,
+      duration: const Duration(milliseconds: 900),
+    )..repeat();
+  }
+
+  @override
+  void dispose() {
+    _controller.dispose();
+    super.dispose();
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    return Align(
+      alignment: Alignment.centerLeft,
+      child: Container(
+        margin: const EdgeInsets.only(bottom: 11),
+        padding: const EdgeInsets.symmetric(horizontal: 14, vertical: 11),
+        decoration: BoxDecoration(
+          color: AppColors.panel,
+          borderRadius: BorderRadius.circular(5),
+        ),
+        child: AnimatedBuilder(
+          animation: _controller,
+          builder: (context, _) {
+            return Row(
+              mainAxisSize: MainAxisSize.min,
+              children: [
+                ...List<Widget>.generate(3, (index) {
+                  final phase = (_controller.value - index * 0.2) % 1.0;
+                  final opacity =
+                      (0.28 +
+                              0.72 *
+                                  (1 - (phase - 0.5).abs() * 2).clamp(0.0, 1.0))
+                          .toDouble();
+                  return Container(
+                    width: 6,
+                    height: 6,
+                    margin: const EdgeInsets.symmetric(horizontal: 3),
+                    decoration: BoxDecoration(
+                      color: AppColors.text.withValues(alpha: opacity),
+                      shape: BoxShape.circle,
+                    ),
+                  );
+                }),
+                const SizedBox(width: 9),
+                Flexible(
+                  child: Text(
+                    widget.label,
+                    style: const TextStyle(
+                      color: AppColors.muted,
+                      fontSize: 12,
+                    ),
+                  ),
+                ),
+              ],
+            );
+          },
+        ),
+      ),
+    );
+  }
+}
+
+class _AttachmentOption extends StatelessWidget {
+  const _AttachmentOption({
+    required this.icon,
+    required this.title,
+    required this.onTap,
+  });
+
+  final IconData icon;
+  final String title;
+  final VoidCallback onTap;
+
+  @override
+  Widget build(BuildContext context) {
+    return Material(
+      color: Colors.transparent,
+      child: ListTile(
+        contentPadding: EdgeInsets.zero,
+        leading: Icon(icon, color: AppColors.muted),
+        title: Text(
+          title,
+          style: const TextStyle(color: AppColors.text, fontSize: 15),
+        ),
+        trailing: const Icon(
+          Icons.chevron_right_rounded,
+          color: AppColors.muted,
+        ),
+        onTap: onTap,
+      ),
+    );
+  }
+}
+
+class SettingsScreen extends StatefulWidget {
+  const SettingsScreen({super.key});
+
+  @override
+  State<SettingsScreen> createState() => _SettingsScreenState();
+}
+
+class _SettingsScreenState extends State<SettingsScreen> {
+  String? _selectedId;
+  final Set<String> _downloadedIds = <String>{};
+  String? _downloadingId;
+  double _progress = 0;
+  String? _error;
+  bool _loading = true;
+
+  @override
+  void initState() {
+    super.initState();
+    _refresh();
+  }
+
+  Future<void> _refresh() async {
+    final selected = await ModelLibraryService.instance.selectedModelId();
+    final downloaded = await ModelLibraryService.instance.downloadedModels();
+    if (!mounted) return;
+    setState(() {
+      _selectedId = selected;
+      _downloadedIds
+        ..clear()
+        ..addAll(downloaded.map((model) => model.id));
+      _loading = false;
+    });
+  }
+
+  Future<void> _download(StudyModel model) async {
+    setState(() {
+      _downloadingId = model.id;
+      _progress = 0;
+      _error = null;
+    });
+    try {
+      await ModelLibraryService.instance.download(
+        model,
+        onProgress: (value) {
+          if (!mounted) return;
+          if ((value * 100).floor() != (_progress * 100).floor() ||
+              value >= 1) {
+            setState(() => _progress = value);
+          }
+        },
+      );
+      final selected = await ModelLibraryService.instance.selectedModelId();
+      if (selected == null)
+        await ModelLibraryService.instance.selectModel(model.id);
+      await _refresh();
+      if (!mounted) return;
+      ScaffoldMessenger.of(context)
+          .showSnackBar(SnackBar(content: Text('${model.name} ÑĞºĞ°Ñ‡Ğ°Ğ½Ğ°.')));
+    } on _DownloadCancelled {
+      if (mounted) {
+        await _refresh();
+        ScaffoldMessenger.of(context)
+            .showSnackBar(const SnackBar(content: Text('Ğ—Ğ°Ğ³Ñ€ÑƒĞ·ĞºĞ° Ğ¾Ñ‚Ğ¼ĞµĞ½ĞµĞ½Ğ°.')));
+      }
+    } catch (error) {
+      if (!mounted) return;
+      setState(() => _error = error.toString());
+      ScaffoldMessenger.of(context).showSnackBar(
+        SnackBar(content: Text('ĞĞµ ÑƒĞ´Ğ°Ğ»Ğ¾ÑÑŒ ÑĞºĞ°Ñ‡Ğ°Ñ‚ÑŒ Ğ¼Ğ¾Ğ´ĞµĞ»ÑŒ: $error')),
+      );
+    } finally {
+      if (mounted) setState(() => _downloadingId = null);
+    }
+  }
+
+  Future<void> _cancelDownload() async {
+    await ModelLibraryService.instance.cancelDownload();
+  }
+
+  Future<void> _select(StudyModel model) async {
+    try {
+      await LocalAiService.instance.unload();
+      await ModelLibraryService.instance.selectModel(model.id);
+      await _refresh();
+    } catch (error) {
+      if (!mounted) return;
+      ScaffoldMessenger.of(context)
+          .showSnackBar(SnackBar(content: Text(error.toString())));
+    }
+  }
+
+  Future<void> _delete(StudyModel model) async {
+    final confirm = await showDialog<bool>(
+      context: context,
+      builder: (dialogContext) => AlertDialog(
+        backgroundColor: AppColors.panel,
+        title: const Text(
+          'Ğ£Ğ´Ğ°Ğ»Ğ¸Ñ‚ÑŒ Ğ¼Ğ¾Ğ´ĞµĞ»ÑŒ?',
+          style: TextStyle(color: AppColors.text),
+        ),
+        content: Text(
+          'Ğ¤Ğ°Ğ¹Ğ» ${model.name} Ğ±ÑƒĞ´ĞµÑ‚ ÑƒĞ´Ğ°Ğ»Ñ‘Ğ½ Ğ¸Ğ· Ğ¿Ğ°Ğ¼ÑÑ‚Ğ¸ Ğ¿Ñ€Ğ¸Ğ»Ğ¾Ğ¶ĞµĞ½Ğ¸Ñ.',
+          style: const TextStyle(color: AppColors.text),
+        ),
+        actions: [
+          TextButton(
+            onPressed: () => Navigator.pop(dialogContext, false),
+            child: const Text('ĞÑ‚Ğ¼ĞµĞ½Ğ°'),
+          ),
+          FilledButton(
+            onPressed: () => Navigator.pop(dialogContext, true),
+            child: const Text('Ğ£Ğ´Ğ°Ğ»Ğ¸Ñ‚ÑŒ'),
+          ),
+        ],
+      ),
+    );
+    if (confirm != true) return;
+    if (_selectedId == model.id) await LocalAiService.instance.unload();
+    await ModelLibraryService.instance.deleteModel(model);
+    await _refresh();
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    return Scaffold(
+      backgroundColor: AppColors.background,
+      body: SafeArea(
+        child: Center(
+          child: ConstrainedBox(
+            constraints: const BoxConstraints(maxWidth: 620),
+            child: Column(
+              crossAxisAlignment: CrossAxisAlignment.stretch,
+              children: [
+                Padding(
+                  padding: const EdgeInsets.fromLTRB(14, 10, 14, 14),
+                  child: Row(
+                    children: [
+                      _SquareIconButton(
+                        icon: Icons.arrow_back_rounded,
+                        tooltip: 'ĞĞ°Ğ·Ğ°Ğ´',
+                        onTap: () => Navigator.of(context).pop(),
+                      ),
+                      const SizedBox(width: 12),
+                      const Expanded(
+                        child: Text(
+                          'ĞĞ°ÑÑ‚Ñ€Ğ¾Ğ¹ĞºĞ¸',
+                          style: TextStyle(
+                            color: AppColors.text,
+                            fontSize: 23,
+                            fontWeight: FontWeight.w400,
+                          ),
+                        ),
+                      ),
+                    ],
+                  ),
+                ),
+                const Padding(
+                  padding: EdgeInsets.fromLTRB(16, 5, 16, 10),
+                  child: Text(
+                    'ĞœĞ¾Ğ´ĞµĞ»Ğ¸',
+                    style: TextStyle(
+                      color: AppColors.text,
+                      fontSize: 27,
+                      fontWeight: FontWeight.w400,
+                    ),
+                  ),
+                ),
+                const Padding(
+                  padding: EdgeInsets.fromLTRB(16, 0, 16, 14),
+                  child: Text(
+                    'Ğ¡ĞºĞ°Ñ‡Ğ°Ğ¹ Ğ¼Ğ¾Ğ´ĞµĞ»ÑŒ Ğ¾Ğ´Ğ¸Ğ½ Ñ€Ğ°Ğ· Ğ¸ Ğ²Ñ‹Ğ±ĞµÑ€Ğ¸, ĞºĞ°ĞºÑƒÑ Ğ¸ÑĞ¿Ğ¾Ğ»ÑŒĞ·Ğ¾Ğ²Ğ°Ñ‚ÑŒ Ğ´Ğ»Ñ Ğ·Ğ°Ğ¿Ñ€Ğ¾ÑĞ¾Ğ². Ğ’ÑĞµ Ğ²Ñ‹Ñ‡Ğ¸ÑĞ»ĞµĞ½Ğ¸Ñ Ğ²Ñ‹Ğ¿Ğ¾Ğ»Ğ½ÑÑÑ‚ÑÑ Ğ½Ğ° ÑƒÑÑ‚Ñ€Ğ¾Ğ¹ÑÑ‚Ğ²Ğµ.',
+                    style: TextStyle(
+                      color: AppColors.muted,
+                      fontSize: 13,
+                      height: 1.4,
+                    ),
+                  ),
+                ),
+                if (_loading)
+                  const Expanded(
+                    child: Center(
+                      child: CircularProgressIndicator(color: AppColors.text),
+                    ),
+                  )
+                else
+                  Expanded(
+                    child: ListView.separated(
+                      padding: const EdgeInsets.fromLTRB(14, 0, 14, 14),
+                      itemCount: StudyModel.all.length,
+                      separatorBuilder: (_, __) => const SizedBox(height: 9),
+                      itemBuilder: (context, index) {
+                        final model = StudyModel.all[index];
+                        final downloaded = _downloadedIds.contains(model.id);
+                        final active = _selectedId == model.id && downloaded;
+                        final downloading = _downloadingId == model.id;
+                        return Container(
+                          padding: const EdgeInsets.all(13),
+                          decoration: BoxDecoration(
+                            color: AppColors.panel,
+                            border: Border.all(
+                              color: active
+                                  ? AppColors.muted
+                                  : AppColors.border,
+                            ),
+                            borderRadius: BorderRadius.circular(7),
+                          ),
+                          child: Column(
+                            crossAxisAlignment: CrossAxisAlignment.start,
+                            children: [
+                              Row(
+                                children: [
+                                  Expanded(
+                                    child: Text(
+                                      model.name,
+                                      style: const TextStyle(
+                                        color: AppColors.text,
+                                        fontSize: 16,
+                                        fontWeight: FontWeight.w500,
+                                      ),
+                                    ),
+                                  ),
+                                  if (active)
+                                    const _ModelStatus(label: 'Ğ˜ÑĞ¿Ğ¾Ğ»ÑŒĞ·ÑƒĞµÑ‚ÑÑ')
+                                  else if (downloaded)
+                                    const _ModelStatus(label: 'Ğ¡ĞºĞ°Ñ‡Ğ°Ğ½Ğ°')
+                                  else
+                                    const _ModelStatus(label: 'ĞĞµ ÑĞºĞ°Ñ‡Ğ°Ğ½Ğ°'),
+                                ],
+                              ),
+                              const SizedBox(height: 5),
+                              Text(
+                                '${model.parameters}  Â·  ${model.quant}  Â·  ${model.sizeLabel}',
+                                style: const TextStyle(
+                                  color: AppColors.muted,
+                                  fontSize: 11,
+                                ),
+                              ),
+                              if (downloading) ...[
+                                const SizedBox(height: 13),
                                 LinearProgressIndicator(
                                   value: _progress,
                                   minHeight: 4,
