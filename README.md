@@ -1,3 +1,20 @@
 # StudyFlow
 
-Flutter application for studying with an on-device GGUF language model.
+StudyFlow — Flutter-приложение для учёбы с локальным ИИ. Модель GGUF скачивается на устройство и отвечает локально; после загрузки модели интернет для чата не нужен.
+
+## Запуск
+
+Нужны Flutter stable и Dart SDK из `pubspec.yaml`.
+
+```sh
+flutter pub get
+flutter run
+```
+
+В приложении открой настройки, скачай одну из моделей и выбери её. Для первой загрузки модели требуется интернет и свободное место на устройстве.
+
+## iOS IPA в GitHub Actions
+
+Workflow **Build iOS IPA** запускается при каждом push в `main` и вручную со страницы Actions. Он собирает iOS release на macOS и загружает артефакт `StudyFlow-unsigned.ipa`.
+
+Артефакт не подписан Apple Developer сертификатом. Его нужно подписать перед установкой на iPhone. Исходники и модель ИИ в IPA не включены: модель скачивается отдельно из приложения.
