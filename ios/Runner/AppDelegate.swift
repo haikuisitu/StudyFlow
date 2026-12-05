@@ -14,7 +14,9 @@ import Vision
   func didInitializeImplicitFlutterEngine(_ engineBridge: FlutterImplicitEngineBridge) {
     GeneratedPluginRegistrant.register(with: engineBridge.pluginRegistry)
 
-    let registrar = engineBridge.pluginRegistry.registrar(forPlugin: "StudyFlowVision")
+    guard let registrar = engineBridge.pluginRegistry.registrar(forPlugin: "StudyFlowVision") else {
+      return
+    }
     let channel = FlutterMethodChannel(
       name: "studyflow/vision",
       binaryMessenger: registrar.messenger()
