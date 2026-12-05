@@ -4,6 +4,53 @@ import 'dart:math';
 
 import 'package:path_provider/path_provider.dart';
 
+class StudyAiSettings {
+  const StudyAiSettings({
+    this.contextTokens = 2048,
+    this.maxOutputTokens = 192,
+    this.temperature = 0.7,
+    this.topP = 0.8,
+    this.gpuLayers = 99,
+  });
+
+  final int contextTokens;
+  final int maxOutputTokens;
+  final double temperature;
+  final double topP;
+  final int gpuLayers;
+
+  StudyAiSettings copyWith({
+    int? contextTokens,
+    int? maxOutputTokens,
+    double? temperature,
+    double? topP,
+    int? gpuLayers,
+  }) => StudyAiSettings(
+    contextTokens: contextTokens ?? this.contextTokens,
+    maxOutputTokens: maxOutputTokens ?? this.maxOutputTokens,
+    temperature: temperature ?? this.temperature,
+    topP: topP ?? this.topP,
+    gpuLayers: gpuLayers ?? this.gpuLayers,
+  );
+
+  Map<String, Object> toJson() => {
+    'contextTokens': contextTokens,
+    'maxOutputTokens': maxOutputTokens,
+    'temperature': temperature,
+    'topP': topP,
+    'gpuLayers': gpuLayers,
+  };
+
+  factory StudyAiSettings.fromJson(Map<String, dynamic> json) =>
+      StudyAiSettings(
+        contextTokens: json['contextTokens'] as int? ?? 2048,
+        maxOutputTokens: json['maxOutputTokens'] as int? ?? 192,
+        temperature: (json['temperature'] as num?)?.toDouble() ?? 0.7,
+        topP: (json['topP'] as num?)?.toDouble() ?? 0.8,
+        gpuLayers: json['gpuLayers'] as int? ?? 99,
+      );
+}
+
 class ChatMessage {
   const ChatMessage({
     required this.text,
@@ -151,6 +198,31 @@ class ChatStorageService {
   Future<File> get _historyFile async {
     final support = await _supportDirectory;
     return File('${support.path}${Platform.pathSeparator}chats.json.gz');
+  }
+
+  Future<File> get _settingsFile async {
+    final support = await _supportDirectory;
+    return File('${support.path}${Platform.pathSeparator}ai_settings.json');
+  }
+
+  Future<StudyAiSettings> loadAiSettings() async {
+    final file = await _settingsFile;
+    if (!await file.exists()) return const StudyAiSettings();
+    try {
+      return StudyAiSettings.fromJson(
+        jsonDecode(await file.readAsString()) as Map<String, dynamic>,
+      );
+    } catch (_) {
+      return const StudyAiSettings();
+    }
+  }
+
+  Future<void> saveAiSettings(StudyAiSettings settings) async {
+    final file = await _settingsFile;
+    final temporary = File('${file.path}.tmp');
+    await temporary.writeAsString(jsonEncode(settings.toJson()), flush: true);
+    if (await file.exists()) await file.delete();
+    await temporary.rename(file.path);
   }
 
   Future<Directory> get _imagesDirectory async {

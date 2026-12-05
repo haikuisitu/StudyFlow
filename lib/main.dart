@@ -298,18 +298,24 @@ class LocalAiService {
 
   LlamaEngine? _engine;
   String? _loadedModelId;
+  int? _loadedContextSize;
+  int? _loadedGpuLayers;
   Future<void>? _loadInProgress;
 
   bool get isLoaded => _engine?.isReady ?? false;
 
-  Future<void> loadModel(StudyModel model) async {
+  Future<void> loadModel(StudyModel model, StudyAiSettings settings) async {
     final pending = _loadInProgress;
     if (pending != null) await pending;
-    if (_engine != null && _loadedModelId == model.id && _engine!.isReady)
+    if (_engine != null &&
+        _loadedModelId == model.id &&
+        _loadedContextSize == settings.contextTokens &&
+        _loadedGpuLayers == settings.gpuLayers &&
+        _engine!.isReady)
       return;
     if (_engine != null) await unload();
 
-    final operation = _load(model);
+    final operation = _load(model, settings);
     _loadInProgress = operation;
     try {
       await operation;
@@ -318,7 +324,7 @@ class LocalAiService {
     }
   }
 
-  Future<void> _load(StudyModel model) async {
+  Future<void> _load(StudyModel model, StudyAiSettings settings) async {
     final file = await ModelLibraryService.instance.fileFor(model);
     if (!await file.exists())
       throw StateError(
@@ -327,19 +333,25 @@ class LocalAiService {
 
     final engine = await LlamaEngine.load(
       LlamaModel(ModelSource.path(file.path)),
-      params: ModelParams(contextSize: model.contextSize, gpuLayers: 99),
+      params: ModelParams(
+        contextSize: settings.contextTokens,
+        gpuLayers: settings.gpuLayers,
+      ),
     );
     _engine = engine;
     _loadedModelId = model.id;
+    _loadedContextSize = settings.contextTokens;
+    _loadedGpuLayers = settings.gpuLayers;
   }
 
   Stream<String> generate({
     required List<ChatMessage> history,
     required StudyModel model,
+    required StudyAiSettings settings,
     required bool thinking,
     required ValueChanged<LlamaGenerationUsage> onUsage,
   }) async* {
-    await loadModel(model);
+    await loadModel(model, settings);
     final engine = _engine;
     if (engine == null) throw StateError('Модель не загружена.');
 
@@ -350,7 +362,9 @@ class LocalAiService {
             'Ты — StudyFlow, лаконичный учебный помощник. Отвечай по-русски. '
             'Не начинай с приветствий и вводных фраз. Сразу переходи к решению. '
             'Показывай только необходимые шаги и чёткий итог. Не выдумывай данные; '
-            'если условие неполное или непонятное, коротко уточни это.',
+            'если условие неполное или непонятное, коротко уточни это. '
+            'Формулы записывай в LaTeX: inline оборачивай в $...$, '
+            'отдельные формулы — в $$...$$. Не оставляй команды LaTeX голыми.',
       ),
       ...history.map((message) {
         final promptText = message.ocrText == null
@@ -367,9 +381,9 @@ class LocalAiService {
     await for (final chunk in engine.create(
       messages,
       params: GenerationParams(
-        maxTokens: thinking ? 384 : 192,
-        temp: thinking ? 0.55 : 0.7,
-        topP: thinking ? 0.9 : 0.8,
+        maxTokens: settings.maxOutputTokens,
+        temp: settings.temperature,
+        topP: settings.topP,
       ),
       enableThinking: thinking,
     )) {
@@ -391,6 +405,8 @@ class LocalAiService {
     final engine = _engine;
     _engine = null;
     _loadedModelId = null;
+    _loadedContextSize = null;
+    _loadedGpuLayers = null;
     if (engine != null && !engine.isDisposed) await engine.dispose();
   }
 }
@@ -1006,6 +1022,8 @@ class _ChatScreenState extends State<ChatScreen>
       ocrText: ocrText,
       usedPhotoOcr: imagePath != null,
     );
+    final aiSettings = await ChatStorageService.instance.loadAiSettings();
+    if (!mounted) return;
     setState(() {
       _messages.add(userMessage);
       _pendingImagePath = null;
@@ -1046,7 +1064,7 @@ class _ChatScreenState extends State<ChatScreen>
           isUser: false,
           modelName: model.name,
           modelQuant: model.quant,
-          contextSize: model.contextSize,
+          contextSize: aiSettings.contextTokens,
           thinkingMode: _thinkingMode,
           usedPhotoOcr: userMessage.usedPhotoOcr,
         ),
@@ -1061,15 +1079,13 @@ class _ChatScreenState extends State<ChatScreen>
       await for (final delta in LocalAiService.instance.generate(
         history: trimmedHistory,
         model: model,
+        settings: aiSettings,
         thinking: _thinkingMode,
         onUsage: (value) => usage = value,
       )) {
         answer.write(delta);
         if (!mounted) return;
         setState(() {
-          _messages[_messages.length - 1] = _messages.last.copyWith(
-            text: answer.toString(),
-          );
           _generationStatus = _thinkingMode ? 'Размышляю…' : 'Генерирую…';
         });
         _scrollToBottom();
@@ -1861,10 +1877,7 @@ class _MessageBubble extends StatelessWidget {
                 ],
                 if (message.text.isNotEmpty)
                   MarkdownLatex(
-                    data: message.text.replaceAllMapped(
-                      RegExp(r'==([^=\n]+)=='),
-                      (match) => '**${match[1]}**',
-                    ),
+                    data: _renderableMath(message.text),
                     theme: _studyMarkdownTheme,
                     selectable: true,
                     padding: EdgeInsets.zero,
@@ -1876,6 +1889,19 @@ class _MessageBubble extends StatelessWidget {
       ),
     );
   }
+}
+
+String _renderableMath(String source) {
+  final parts = source.split('```');
+  final bareFormula = RegExp(
+    r'(?<![$\\])\(\s*([^()\n]*\\(?:frac|sqrt|sum|int|lim|pi|alpha|beta|theta|cdot|times|pm|leq|geq)[^()\n]*)\s*\)',
+  );
+  for (var index = 0; index < parts.length; index += 2) {
+    parts[index] = parts[index]
+        .replaceAllMapped(bareFormula, (match) => '\$${match[0]}\$')
+        .replaceAllMapped(RegExp(r'==([^=\n]+)=='), (match) => '**${match[1]}**');
+  }
+  return parts.join('```');
 }
 
 class _StatRow extends StatelessWidget {
@@ -2035,6 +2061,7 @@ class _SettingsScreenState extends State<SettingsScreen> {
   double _progress = 0;
   String? _error;
   bool _loading = true;
+  StudyAiSettings? _aiSettings;
 
   @override
   void initState() {
@@ -2045,14 +2072,165 @@ class _SettingsScreenState extends State<SettingsScreen> {
   Future<void> _refresh() async {
     final selected = await ModelLibraryService.instance.selectedModelId();
     final downloaded = await ModelLibraryService.instance.downloadedModels();
+    final aiSettings = await ChatStorageService.instance.loadAiSettings();
     if (!mounted) return;
     setState(() {
       _selectedId = selected;
+      _aiSettings = aiSettings;
       _downloadedIds
         ..clear()
         ..addAll(downloaded.map((model) => model.id));
       _loading = false;
     });
+  }
+
+  Future<void> _saveAiSettings(StudyAiSettings updated) async {
+    final storage = ChatStorageService.instance;
+    final previous = await storage.loadAiSettings();
+    await storage.saveAiSettings(updated);
+    if (previous.contextTokens != updated.contextTokens ||
+        previous.gpuLayers != updated.gpuLayers) {
+      await LocalAiService.instance.unload();
+    }
+  }
+
+  Widget _aiSettingsPanel() {
+    final settings = _aiSettings ?? const StudyAiSettings();
+    Widget choice<T>({
+      required String label,
+      required T value,
+      required List<T> values,
+      required ValueChanged<T> onChanged,
+    }) =>
+        Padding(
+          padding: const EdgeInsets.symmetric(vertical: 7),
+          child: Row(
+            children: [
+              Expanded(
+                child: Text(
+                  label,
+                  style: const TextStyle(color: AppColors.text, fontSize: 13),
+                ),
+              ),
+              DropdownButtonHideUnderline(
+                child: DropdownButton<T>(
+                  value: value,
+                  dropdownColor: AppColors.panelLight,
+                  style: const TextStyle(color: AppColors.text, fontSize: 13),
+                  items: values
+                      .map(
+                        (item) => DropdownMenuItem<T>(
+                          value: item,
+                          child: Text('$item'),
+                        ),
+                      )
+                      .toList(),
+                  onChanged: (item) {
+                    if (item != null) onChanged(item);
+                  },
+                ),
+              ),
+            ],
+          ),
+        );
+
+    return Container(
+      padding: const EdgeInsets.all(14),
+      decoration: BoxDecoration(
+        color: AppColors.panel,
+        border: Border.all(color: AppColors.border),
+        borderRadius: BorderRadius.circular(7),
+      ),
+      child: Column(
+        crossAxisAlignment: CrossAxisAlignment.start,
+        children: [
+          const Text(
+            'Параметры модели',
+            style: TextStyle(
+              color: AppColors.text,
+              fontSize: 18,
+              fontWeight: FontWeight.w500,
+            ),
+          ),
+          const SizedBox(height: 4),
+          const Text(
+            'Настройки хранятся на устройстве. Новый контекст и число GPU-слоёв применятся при следующей загрузке модели.',
+            style: TextStyle(color: AppColors.muted, fontSize: 11, height: 1.4),
+          ),
+          const SizedBox(height: 9),
+          choice<int>(
+            label: 'Контекст, токенов',
+            value: settings.contextTokens,
+            values: const [512, 1024, 2048, 4096, 8192],
+            onChanged: (value) {
+              final updated = settings.copyWith(contextTokens: value);
+              setState(() => _aiSettings = updated);
+              unawaited(_saveAiSettings(updated));
+            },
+          ),
+          choice<int>(
+            label: 'Длина ответа, токенов',
+            value: settings.maxOutputTokens,
+            values: const [64, 128, 192, 256, 384, 512, 768],
+            onChanged: (value) {
+              final updated = settings.copyWith(maxOutputTokens: value);
+              setState(() => _aiSettings = updated);
+              unawaited(_saveAiSettings(updated));
+            },
+          ),
+          choice<int>(
+            label: 'Слои на GPU',
+            value: settings.gpuLayers,
+            values: const [0, 10, 20, 40, 99],
+            onChanged: (value) {
+              final updated = settings.copyWith(gpuLayers: value);
+              setState(() => _aiSettings = updated);
+              unawaited(_saveAiSettings(updated));
+            },
+          ),
+          const SizedBox(height: 8),
+          Row(
+            children: [
+              Expanded(
+                child: Text(
+                  'Температура  ·  ${settings.temperature.toStringAsFixed(2)}',
+                  style: const TextStyle(color: AppColors.text, fontSize: 13),
+                ),
+              ),
+            ],
+          ),
+          Slider(
+            value: settings.temperature,
+            min: 0.1,
+            max: 1.2,
+            divisions: 11,
+            activeColor: AppColors.action,
+            onChanged: (value) => setState(
+              () => _aiSettings = settings.copyWith(temperature: value),
+            ),
+            onChangeEnd: (value) => unawaited(
+              _saveAiSettings(settings.copyWith(temperature: value)),
+            ),
+          ),
+          Text(
+            'Top-p  ·  ${settings.topP.toStringAsFixed(2)}',
+            style: const TextStyle(color: AppColors.text, fontSize: 13),
+          ),
+          Slider(
+            value: settings.topP,
+            min: 0.1,
+            max: 1,
+            divisions: 9,
+            activeColor: AppColors.action,
+            onChanged: (value) => setState(
+              () => _aiSettings = settings.copyWith(topP: value),
+            ),
+            onChangeEnd: (value) =>
+                unawaited(_saveAiSettings(settings.copyWith(topP: value))),
+          ),
+        ],
+      ),
+    );
   }
 
   Future<void> _download(StudyModel model) async {
@@ -2209,9 +2387,12 @@ class _SettingsScreenState extends State<SettingsScreen> {
                   Expanded(
                     child: ListView.separated(
                       padding: const EdgeInsets.fromLTRB(14, 0, 14, 14),
-                      itemCount: StudyModel.all.length,
+                      itemCount: StudyModel.all.length + 1,
                       separatorBuilder: (_, __) => const SizedBox(height: 9),
                       itemBuilder: (context, index) {
+                        if (index == StudyModel.all.length) {
+                          return _aiSettingsPanel();
+                        }
                         final model = StudyModel.all[index];
                         final downloaded = _downloadedIds.contains(model.id);
                         final active = _selectedId == model.id && downloaded;
